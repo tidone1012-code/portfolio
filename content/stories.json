@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "vlog-mot-ngay",
+    "date": "",
+    "tag": "vlog",
+    "title": {
+      "vi": "Vlog: Một ngày của mình ở Đài Bắc (mẫu)",
+      "en": "Vlog: A day in my life in Taipei (sample)",
+      "zh": "Vlog：我在台北的一天（範例）"
+    },
+    "excerpt": {
+      "vi": "Dán link YouTube vào ô Video để vlog hiện ở đây, ảnh thu nhỏ sẽ tự lấy từ YouTube.",
+      "en": "Paste a YouTube link into the Video field and the vlog appears here with its thumbnail.",
+      "zh": "在「影片」欄貼上 YouTube 連結，Vlog 就會出現在這裡並自動帶出縮圖。"
+    },
+    "body": {
+      "vi": "(Vlog mẫu – thay bằng vlog thật của bạn.)",
+      "en": "(Sample vlog – replace with your own.)",
+      "zh": "（範例 Vlog——請換成你的影片。）"
+    },
+    "cover": "images/uploads/life-3.jpg",
+    "images": [],
+    "video": "",
+    "link": ""
+  },
+  {
+    "slug": "truyen-kinh-di-len-youtube",
+    "date": "2025",
+    "tag": "story",
+    "title": {
+      "vi": "Từ trang viết đến tai người nghe: truyện kinh dị của mình lên YouTube",
+      "en": "From page to ears: my horror stories on YouTube",
+      "zh": "從文字到聲音：我的恐怖小說登上 YouTube"
+    },
+    "excerpt": {
+      "vi": "Ngoài thiết kế, mình viết truyện kinh dị ngắn. Vài truyện đã được các kênh YouTube mua bản quyền và làm thành audio.",
+      "en": "Besides design, I write horror short stories. Several have been licensed by YouTube channels and turned into audio.",
+      "zh": "除了設計，我也寫恐怖短篇小說，其中幾篇已被 YouTube 頻道購買版權並改編成有聲作品。"
+    },
+    "body": {
+      "vi": "(Bài mẫu – bạn viết lại câu chuyện bằng lời của mình trong trang quản trị.)\n\nKể về lý do bắt đầu viết, truyện đầu tiên được mua bản quyền, cảm giác lần đầu nghe truyện của mình được đọc thành audio…",
+      "en": "(Sample post – rewrite it in your own words in the admin panel.)",
+      "zh": "（範例文章——請在管理頁面以自己的話改寫。）"
+    },
+    "cover": "",
+    "images": [],
+    "video": "",
+    "link": ""
+  },
+  {
+    "slug": "sticker-line",
+    "date": "",
+    "tag": "daily",
+    "title": {
+      "vi": "Làm sticker LINE: dự án nhỏ, bài học lớn",
+      "en": "Making LINE stickers: a small project, big lessons",
+      "zh": "做 LINE 貼圖：小專案，大收穫"
+    },
+    "excerpt": {
+      "vi": "Thiết kế một bộ sticker và tự mở bán. Từ phác thảo đến lúc có người mua đầu tiên.",
+      "en": "Designing a sticker set and selling it myself, from sketches to the first sale.",
+      "zh": "從草稿到第一位買家：自己設計並上架一組貼圖。"
+    },
+    "body": {
+      "vi": "(Bài mẫu – bạn viết lại trong trang quản trị.)",
+      "en": "(Sample post – rewrite it in the admin panel.)",
+      "zh": "（範例文章——請在管理頁面改寫。）"
+    },
+    "cover": "",
+    "images": [],
+    "video": "",
+    "link": ""
+  },
+  {
+    "slug": "hanh-trinh-dai-bac",
+    "date": "2022",
+    "tag": "inspiration",
+    "title": {
+      "vi": "Hai năm học tiếng Trung trước khi bước vào trường thiết kế",
+      "en": "Two years of Mandarin before design school",
+      "zh": "進入設計系之前的兩年華語之路"
+    },
+    "excerpt": {
+      "vi": "Từ Việt Nam sang Đài Bắc, bắt đầu ở Trung tâm Hoa ngữ NTNU rồi vào ngành Thiết kế Truyền thông số.",
+      "en": "From Vietnam to Taipei: starting at NTNU's Mandarin Training Center, then moving on to Digital Media Design.",
+      "zh": "從越南來到台北，先在師大國語教學中心學習，再進入數位媒體設計學系。"
+    },
+    "body": {
+      "vi": "(Bài mẫu – bạn viết lại trong trang quản trị.)",
+      "en": "(Sample post – rewrite it in the admin panel.)",
+      "zh": "（範例文章——請在管理頁面改寫。）"
+    },
+    "cover": "",
+    "images": [],
+    "video": "",
+    "link": ""
+  }
+]

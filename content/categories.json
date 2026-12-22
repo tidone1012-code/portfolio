@@ -1,0 +1,174 @@
+[
+ {
+  "id": "case",
+  "icon": "book",
+  "label": {
+   "vi": "Dự án tổng thể / Nghiên cứu",
+   "en": "Case Studies / Research",
+   "zh": "整合專案/深度研究"
+  },
+  "subs": [
+   {
+    "id": "research",
+    "label": {
+     "vi": "Nghiên cứu & hoàn thiện",
+     "en": "Research & Full Projects",
+     "zh": "研究與完整專案"
+    }
+   },
+   {
+    "id": "branding",
+    "label": {
+     "vi": "Branding Identity",
+     "en": "Branding Identity",
+     "zh": "品牌識別"
+    }
+   },
+   {
+    "id": "uiux",
+    "label": {
+     "vi": "UI/UX & Tương tác",
+     "en": "UI/UX & Interaction",
+     "zh": "UI/UX 與互動設計"
+    }
+   }
+  ]
+ },
+ {
+  "id": "3d",
+  "icon": "cube",
+  "label": {
+   "vi": "Không gian 3D / Chuyển động",
+   "en": "3D Space / Motion",
+   "zh": "3D 空間/動態"
+  },
+  "subs": [
+   {
+    "id": "modeling",
+    "label": {
+     "vi": "3D Modeling",
+     "en": "3D Modeling",
+     "zh": "3D 建模"
+    }
+   },
+   {
+    "id": "video",
+    "label": {
+     "vi": "Video 3D Motion",
+     "en": "3D Motion Video",
+     "zh": "3D 動態影片"
+    }
+   },
+   {
+    "id": "motion",
+    "label": {
+     "vi": "Motion Design (AE)",
+     "en": "Motion Design (AE)",
+     "zh": "動態設計（AE）"
+    }
+   }
+  ]
+ },
+ {
+  "id": "graphic",
+  "icon": "poster",
+  "label": {
+   "vi": "Đồ hoạ phẳng / Ấn phẩm in",
+   "en": "Graphic Design / Print Media",
+   "zh": "平面設計/印刷品"
+  },
+  "subs": [
+   {
+    "id": "logo",
+    "label": {
+     "vi": "Logo",
+     "en": "Logo Design",
+     "zh": "標誌設計"
+    }
+   },
+   {
+    "id": "poster",
+    "label": {
+     "vi": "Poster & Banner",
+     "en": "Poster & Banner",
+     "zh": "海報與橫幅"
+    }
+   },
+   {
+    "id": "infographic",
+    "label": {
+     "vi": "Infographic Design",
+     "en": "Infographic Design",
+     "zh": "資訊圖表設計"
+    }
+   },
+   {
+    "id": "social",
+    "label": {
+     "vi": "Social Post",
+     "en": "Social Post",
+     "zh": "社群貼文"
+    }
+   },
+   {
+    "id": "packaging",
+    "label": {
+     "vi": "Bao bì",
+     "en": "Packaging",
+     "zh": "包裝設計"
+    }
+   },
+   {
+    "id": "other",
+    "label": {
+     "vi": "Ấn phẩm khác",
+     "en": "Other Print & Merch",
+     "zh": "其他印刷品與周邊"
+    }
+   },
+   {
+    "id": "photo",
+    "label": {
+     "vi": "Nhiếp ảnh sản phẩm",
+     "en": "Product Photography",
+     "zh": "商品攝影"
+    }
+   }
+  ]
+ },
+ {
+  "id": "illus",
+  "icon": "brush",
+  "label": {
+   "vi": "Minh hoạ / Nghệ thuật số",
+   "en": "Illustration / Digital Art",
+   "zh": "插畫/數位藝術"
+  },
+  "subs": [
+   {
+    "id": "digital",
+    "label": {
+     "vi": "Digital / Concept Art",
+     "en": "Digital / Concept Art",
+     "zh": "數位繪畫／概念藝術"
+    }
+   },
+   {
+    "id": "vector",
+    "label": {
+     "vi": "Minh hoạ vector",
+     "en": "Vector Illustration",
+     "zh": "向量插畫"
+    }
+   },
+   {
+    "id": "character",
+    "label": {
+     "vi": "Thiết kế nhân vật",
+     "en": "Character Design",
+     "zh": "角色設計"
+    }
+   }
+  ]
+ }
+]

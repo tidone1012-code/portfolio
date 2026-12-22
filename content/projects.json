@@ -1,0 +1,4891 @@
+[
+ {
+  "slug": "cytera",
+  "pinned": true,
+  "year": "2026",
+  "tags": [
+   "case/branding"
+  ],
+  "tools": [
+   "blender",
+   "ps",
+   "ai"
+  ],
+  "title": {
+   "vi": "Cytéra – Copper Peptide Renewal Serum",
+   "en": "Cytéra – Copper Peptide Renewal Serum",
+   "zh": "Cytéra – Copper Peptide Renewal Serum"
+  },
+  "subtitle": {
+   "vi": "Key visual 3D cho serum phục hồi da",
+   "en": "3D key visuals for a skin-renewal serum",
+   "zh": "修護精華液 3D 主視覺"
+  },
+  "cover": "images/projects/cytera/kv-lab.jpg",
+  "description": {
+   "vi": "Cytéra Copper Peptide Renewal Serum (Formula 03) là serum hỗ trợ tái tạo da, tăng độ đàn hồi và củng cố hàng rào bảo vệ, với các hoạt chất Copper Tripeptide-1, Multi-Peptide, Panthenol, Hyaluronic Acid và Ectoin. Mình xây dựng bộ key visual 3D mang tinh thần phòng thí nghiệm hiện đại: tông xanh cobalt, thuỷ tinh, giọt serum và tế bào bọt khí, để truyền tải cảm giác khoa học, tinh khiết và đáng tin cậy.",
+   "en": "Cytéra Copper Peptide Renewal Serum (Formula 03) supports skin renewal, improves elasticity and reinforces the skin barrier, powered by Copper Tripeptide-1, Multi-Peptide, Panthenol, Hyaluronic Acid and Ectoin. I built a set of 3D key visuals in the spirit of a modern lab – cobalt blue, glass, serum droplets and bubble cells – to convey a scientific, pure and trustworthy feeling.",
+   "zh": "Cytéra 胜肽修護精華液（Formula 03）含銅胜肽、多元胜肽、泛醇、玻尿酸與依克多因，幫助肌膚更新、提升彈性並強化屏障。我以現代實驗室為靈感打造一系列 3D 主視覺——鈷藍色調、玻璃器皿、精華液滴與氣泡細胞——傳達科學、純淨且值得信賴的品牌感受。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thương hiệu giả định",
+     "en": "Personal project – fictional brand",
+     "zh": "個人專案"
+    }
+   },
+   {
+    "k": {
+     "vi": "Điểm nhấn",
+     "en": "Highlights",
+     "zh": "重點"
+    },
+    "v": {
+     "vi": "Serum · Dưỡng da · Nghiên cứu · Phòng lab",
+     "en": "Serum · Skincare · Research · Laboratory",
+     "zh": "精華液 · 保養 · 研究 · 實驗室"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Sản phẩm",
+     "en": "The product",
+     "zh": "產品"
+    },
+    "text": {
+     "vi": "Chai thuỷ tinh xanh đậm, nắp nhỏ giọt và nhãn trắng tối giản.",
+     "en": "Deep-blue glass bottle, dropper cap and a minimal white label.",
+     "zh": "深藍玻璃瓶、滴管瓶蓋與極簡白色標籤。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/cytera/bottle.jpg",
+       "r": 0.5625
+      },
+      {
+       "src": "images/projects/cytera/dropper.jpg",
+       "r": 0.5625
+      }
+     ],
+     [
+      {
+       "src": "images/projects/cytera/label-wrap.jpg",
+       "r": 0.7506
+      },
+      {
+       "src": "images/projects/cytera/label-front.jpg",
+       "r": 0.7506
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Bộ key visual 3D",
+     "en": "3D key visual series",
+     "zh": "3D 主視覺系列"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/cytera/logo-blue.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/cytera/kv-microscope.jpg",
+       "r": 0.5625
+      },
+      {
+       "src": "images/projects/cytera/kv-hydration.jpg",
+       "r": 0.5625
+      }
+     ],
+     [
+      {
+       "src": "images/projects/cytera/kv-barrier.jpg",
+       "r": 0.5625
+      },
+      {
+       "src": "images/projects/cytera/kv-drop.jpg",
+       "r": 0.5625
+      },
+      {
+       "src": "images/projects/cytera/kv-lab.jpg",
+       "r": 0.5625
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/cytera/card.jpg"
+ },
+ {
+  "slug": "metlform",
+  "pinned": true,
+  "year": "2026",
+  "tags": [
+   "case/branding",
+   "3d/video"
+  ],
+  "tools": [
+   "blender",
+   "ps",
+   "ai",
+   "davinci"
+  ],
+  "title": {
+   "vi": "METLFORM – M04 Armor Lighter",
+   "en": "METLFORM – M04 Armor Lighter",
+   "zh": "METLFORM – M04 Armor Lighter"
+  },
+  "subtitle": {
+   "vi": "Logo, poster và video 3D cho bật lửa kim loại",
+   "en": "Logo, posters and 3D video for a metal lighter",
+   "zh": "金屬打火機的標誌、海報與 3D 影片"
+  },
+  "cover": "images/projects/metlform/motion-poster.jpg",
+  "coverVideo": "images/projects/metlform/motion.mp4",
+  "description": {
+   "vi": "METLFORM là thương hiệu bật lửa kim loại giả định. Mình dựng mô hình 3D chiếc bật lửa M04 Armor Lighter thuộc dòng Essential Series, thiết kế logo và làm bộ poster cùng một video motion ngắn. Hình ảnh dùng tông đen xám lạnh và ánh lửa ấm để làm nổi chất liệu thép không gỉ.",
+   "en": "METLFORM is a fictional metal-lighter brand. I modelled the M04 Armor Lighter from its Essential Series in 3D, designed the logo, and created a poster set and a short motion video. The visuals pair cold black-and-grey tones with a warm flame to bring out the stainless-steel finish.",
+   "zh": "METLFORM 是一個虛構的金屬打火機品牌。我以 3D 建模製作 Essential Series 的 M04 Armor Lighter，設計標誌，並完成一系列海報與一支短動態影片。畫面以冷調黑灰搭配溫暖火光，突顯不鏽鋼的質感。"
+  },
+  "keywords": {
+   "vi": "Sản phẩm 3D · Kim loại · Render · Motion",
+   "en": "3D product · Metal · Render · Motion",
+   "zh": "3D 產品 · 金屬 · 渲染 · 動態"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thương hiệu giả định",
+     "en": "Personal project – fictional brand",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Logo",
+     "en": "Logo",
+     "zh": "標誌"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/metlform/logo-white.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/metlform/logo-black.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Poster",
+     "en": "Posters",
+     "zh": "海報"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/metlform/poster-scene.jpg",
+       "r": 0.562
+      },
+      {
+       "src": "images/projects/metlform/poster-closed.jpg",
+       "r": 0.667
+      },
+      {
+       "src": "images/projects/metlform/poster-open.jpg",
+       "r": 0.667
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Render & video",
+     "en": "Render & video",
+     "zh": "渲染與影片"
+    },
+    "text": {
+     "vi": "Bật tiếng trên video để nghe âm thanh.",
+     "en": "Unmute the video to hear the sound.",
+     "zh": "開啟影片聲音以聆聽音效。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/metlform/render.jpg",
+       "r": 0.562
+      },
+      {
+       "video": "images/projects/metlform/motion.mp4",
+       "poster": "images/projects/metlform/motion-poster.jpg",
+       "r": 0.5625
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": ""
+ },
+ {
+  "slug": "coresc",
+  "pinned": true,
+  "year": "2026",
+  "tags": [
+   "case/branding"
+  ],
+  "tools": [
+   "ai",
+   "ps",
+   "blender",
+   "pr"
+  ],
+  "title": {
+   "vi": "CORESC – Essence of the Origin",
+   "en": "CORESC – Essence of the Origin",
+   "zh": "CORESC – Essence of the Origin"
+  },
+  "subtitle": {
+   "vi": "Nhận diện thương hiệu nước hoa & hương liệu",
+   "en": "Fragrance & lifestyle brand identity",
+   "zh": "香氛與生活風格品牌識別"
+  },
+  "cover": "images/projects/coresc/bia.jpg",
+  "description": {
+   "vi": "CORESC là nơi trú ẩn cho những ai muốn quay về cốt lõi của thiên nhiên. Thương hiệu tin rằng sự sang trọng thật sự nằm ở sự giản dị và tinh khiết. Bằng cách kết hợp chất liệu thực vật nguyên bản với thiết kế tối giản, các mùi hương – từ hương gỗ đến thảo mộc tinh tế – tạo nên một khoảng lặng giữa nhịp sống hiện đại. Ở CORESC, chúng tôi không chỉ tạo ra hương thơm, mà mời bạn chạm đến cội nguồn.",
+   "en": "CORESC is a sanctuary for those seeking to return to the core of nature. We believe that true luxury lies in simplicity and purity. By harmonizing raw botanical elements with minimalist design, our fragrances—ranging from wood-based scents to delicate herbal notes—are crafted to provide a moment of stillness in a modern, fast-paced world. At CORESC, we don’t just create scents; we invite you to touch the origin.",
+   "zh": "CORESC是一個讓心靈重歸自然的避風港。我們相信，真正的奢華源於極簡與純粹。透過融合原始植物元素與簡約設計，我們的香氛產品——從木質調到細膩的草本氣息——旨在為快節奏的現代生活提供一隅靜謐。在CORESC，我們不只是調製香氣，更是邀請您與源頭產生共鳴。"
+  },
+  "keywords": {
+   "vi": "Tinh tuý / Cội nguồn / Tinh tế / Bản ngã / Tự nhiên",
+   "en": "Essence / Origin / Refined / Ego / Organic",
+   "zh": "精髓 / 源頭 / 精緻 / 本我 / 自然"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Ngành hàng",
+     "en": "Category",
+     "zh": "類別"
+    },
+    "v": {
+     "vi": "Nước hoa · Tinh dầu · Nến thơm",
+     "en": "Perfume · Essential Oils · Scented Candles",
+     "zh": "香水 · 精油 · 香氛蠟燭"
+    }
+   },
+   {
+    "k": {
+     "vi": "4 dòng hương",
+     "en": "4 fragrance lines",
+     "zh": "四大香氛系列"
+    },
+    "v": {
+     "vi": "Woody · Floral · Herbal · Earthy",
+     "en": "Woody · Floral · Herbal · Earthy",
+     "zh": "木質調 · 花香調 · 草本調 · 大地調"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Thương hiệu",
+     "en": "The brand",
+     "zh": "品牌"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/coresc/bia.jpg",
+       "r": 1.0,
+       "h": 900
+      }
+     ],
+     [
+      {
+       "src": "images/projects/coresc/about.jpg",
+       "r": 1.6849
+      }
+     ],
+     [
+      {
+       "src": "images/projects/coresc/concept.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/coresc/lines.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Nước hoa – Smoked Tea Wood",
+     "en": "Perfume – Smoked Tea Wood",
+     "zh": "香水 – Smoked Tea Wood"
+    },
+    "text": {
+     "vi": "Sản phẩm đầu tiên của dòng Earthy: Trà gỗ hun khói.",
+     "en": "The first scent of the Earthy line: smoked tea wood.",
+     "zh": "大地調系列的第一款香氣：煙燻茶木。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/coresc/perfume-poster.jpg",
+       "r": 0.7188
+      },
+      {
+       "src": "images/projects/coresc/perfume-2.jpg",
+       "r": 0.7188
+      },
+      {
+       "src": "images/projects/coresc/rock.jpg",
+       "r": 0.562
+      },
+      {
+       "video": "images/projects/coresc/perfume-motion.mp4",
+       "poster": "images/projects/coresc/perfume-motion-poster.jpg",
+       "r": 0.5625
+      }
+     ],
+     [
+      {
+       "src": "images/projects/coresc/perfume-wide.jpg",
+       "r": 2.0571
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Nến thơm – Phlox Whisper",
+     "en": "Scented candle – Phlox Whisper",
+     "zh": "香氛蠟燭 – Phlox Whisper"
+    },
+    "text": {
+     "vi": "Sản phẩm thuộc dòng Floral.",
+     "en": "From the Floral line.",
+     "zh": "花香調系列。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/coresc/candle-poster.jpg",
+       "r": 0.6391
+      },
+      {
+       "stack": [
+        {
+         "src": "images/projects/coresc/candle-2.jpg",
+         "r": 1.0
+        },
+        {
+         "src": "images/projects/coresc/candle-3.jpg",
+         "r": 1.0
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Hình ảnh chiến dịch",
+     "en": "Campaign visual",
+     "zh": "形象視覺"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/coresc/model.jpg",
+       "r": 0.75
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/coresc/card-v3.jpg"
+ },
+ {
+  "slug": "tidoapp",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "case/uiux"
+  ],
+  "tools": [
+   "figma",
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "TIDO – Second-hand Fashion App",
+   "en": "TIDO – Second-hand Fashion App",
+   "zh": "TIDO – Second-hand Fashion App"
+  },
+  "subtitle": {
+   "vi": "Thiết kế UI/UX app mua bán quần áo second-hand",
+   "en": "UI/UX design for a second-hand fashion app",
+   "zh": "二手服飾買賣 App 的 UI/UX 設計"
+  },
+  "cover": "images/projects/tidoapp/board-1.jpg",
+  "description": {
+   "vi": "TIDO là app mua bán quần áo second-hand, giúp quần áo được dùng lâu hơn. App dành cho người muốn dọn tủ đồ và người muốn mua đồ hiệu bền đẹp với giá hợp lý. App giải quyết bốn vấn đề: khó tìm đồ đúng phong cách, thông tin sản phẩm không rõ, giao dịch thiếu an toàn và thiếu một cộng đồng đáng tin. Các tính năng chính là tìm kiếm theo phong cách, lưu bộ lọc nhanh, ghi rõ độ mới của món đồ và chat ngay trong app. Mình làm từ nghiên cứu người dùng (persona, user journey, user flow) đến logo, mascot, bộ icon, giao diện và bộ sticker LINE.",
+   "en": "TIDO is a second-hand fashion marketplace app that helps clothes stay in use for longer. It serves people clearing out their wardrobes and buyers looking for durable branded pieces at fair prices. The app tackles four problems: finding items that match your style, unclear product information, unsafe transactions and the lack of a trustworthy community. Key features include style-based search, saved quick filters, clear condition labels and in-app chat. I worked on everything from user research (persona, user journey, user flow) to the logo, mascot, icon set, interface and a LINE sticker pack.",
+   "zh": "TIDO 是一款二手服飾買賣 App，以延長服裝生命週期為核心。它服務想整理衣櫃的賣家，以及希望以合理價格購買耐穿品牌服飾的買家。App 解決四個問題：難以找到符合個人風格的商品、商品資訊不透明、交易安全不足，以及缺乏值得信賴的二手社群。主要功能包括以風格為核心的搜尋、可儲存的快捷篩選、清楚標示新舊程度與內建聊天。我負責從使用者研究（Persona、User Journey、User Flow）到 Logo、吉祥物、圖示、介面與 LINE 貼圖的完整設計。"
+  },
+  "keywords": {
+   "vi": "UI/UX · Second-hand · Mascot · Bền vững",
+   "en": "UI/UX · Second-hand · Mascot · Sustainability",
+   "zh": "UI/UX · 二手 · 吉祥物 · 永續"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án học tập",
+     "en": "Academic project",
+     "zh": "課程專案"
+    }
+   }
+  ],
+  "link": "",
+  "sections": [
+   {
+    "title": {
+     "vi": "Tổng quan dự án",
+     "en": "Project overview",
+     "zh": "專案總覽"
+    },
+    "text": {
+     "vi": "Ý tưởng, nhận diện, quá trình thiết kế, persona và user journey.",
+     "en": "Concept, branding, design process, persona and user journey.",
+     "zh": "設計理念、品牌、設計流程、人物誌與使用者旅程。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/tidoapp/board-1.jpg",
+       "r": 0.706,
+       "full": "images/projects/tidoapp/board-1-full.jpg"
+      },
+      {
+       "src": "images/projects/tidoapp/board-2.jpg",
+       "r": 0.706,
+       "full": "images/projects/tidoapp/board-2-full.jpg"
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tidoapp/board-3.jpg",
+       "r": 1.416,
+       "full": "images/projects/tidoapp/board-3-full.jpg"
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Nhận diện, mascot & sticker LINE",
+     "en": "Identity, mascot & LINE stickers",
+     "zh": "識別、吉祥物與 LINE 貼圖"
+    },
+    "text": {
+     "vi": "Mascot của TIDO đồng thời là nhân vật cho 6 bộ sticker LINE, dùng để trò chuyện và quảng bá app.",
+     "en": "TIDO's mascot is also the star of 6 LINE sticker sets, used for chatting and promoting the app.",
+     "zh": "TIDO 的吉祥物同時也是 6 套 LINE 貼圖的主角，用於聊天與推廣 App。"
+    },
+    "rows": [
+     [
+      {
+       "stack": [
+        {
+         "src": "images/projects/tidoapp/mascot.jpg",
+         "r": 1.414
+        },
+        {
+         "src": "images/projects/tidoapp/icons.jpg",
+         "r": 1.5
+        }
+       ]
+      },
+      {
+       "src": "images/projects/tidoapp/sticker-1.jpg",
+       "r": 0.462
+      },
+      {
+       "src": "images/projects/tidoapp/sticker-2.jpg",
+       "r": 0.462
+      }
+     ]
+    ],
+    "links": [
+     {
+      "kind": "line",
+      "url": "https://store.line.me/search/sticker/zh-Hant?q=TIDO%20Sticker",
+      "label": {
+       "vi": "Xem tất cả sticker TIDO trên LINE Store",
+       "en": "See all TIDO stickers on LINE Store",
+       "zh": "在 LINE 貼圖小舖查看所有 TIDO 貼圖"
+      }
+     }
+    ],
+    "stickers": {
+     "price": "NT$42",
+     "items": [
+      {
+       "name": "TIDO Sticker 1",
+       "img": "images/projects/tidoapp/stickers/set1.jpg",
+       "url": "https://store.line.me/search/sticker/zh-Hant?q=TIDO%20Sticker%201"
+      },
+      {
+       "name": "TIDO Sticker 2",
+       "img": "images/projects/tidoapp/stickers/set2.jpg",
+       "url": "https://store.line.me/search/sticker/zh-Hant?q=TIDO%20Sticker%202"
+      },
+      {
+       "name": "TIDO Sticker 3 (Designer)",
+       "img": "images/projects/tidoapp/stickers/set3.jpg",
+       "url": "https://store.line.me/search/sticker/zh-Hant?q=TIDO%20Sticker%203%20%28Designer%29"
+      },
+      {
+       "name": "TIDO Sticker 4",
+       "img": "images/projects/tidoapp/stickers/set4.jpg",
+       "url": "https://store.line.me/search/sticker/zh-Hant?q=TIDO%20Sticker%204"
+      },
+      {
+       "name": "TIDO Sticker 5",
+       "img": "images/projects/tidoapp/stickers/set5.jpg",
+       "url": "https://store.line.me/search/sticker/zh-Hant?q=TIDO%20Sticker%205"
+      },
+      {
+       "name": "TIDO Sticker 6",
+       "img": "images/projects/tidoapp/stickers/set6.jpg",
+       "url": "https://store.line.me/search/sticker/zh-Hant?q=TIDO%20Sticker%206"
+      }
+     ],
+     "sheets": [
+      {
+       "src": "images/projects/tidoapp/stickers/sheet-a.jpg",
+       "r": 1.0316875460574797
+      },
+      {
+       "src": "images/projects/tidoapp/stickers/sheet-b.jpg",
+       "r": 1.053423626787058
+      }
+     ]
+    }
+   },
+   {
+    "title": {
+     "vi": "Prototype tương tác",
+     "en": "Interactive prototype",
+     "zh": "互動原型"
+    },
+    "text": {
+     "vi": "Chạm vào màn hình điện thoại để dùng thử app ngay trên trang: lướt trang chủ, tìm kiếm, xem xu hướng và trang sản phẩm.",
+     "en": "Tap the phone screen to try the app right here: browse the home feed, search, trends and product pages.",
+     "zh": "點擊手機畫面即可在此直接試用 App：瀏覽首頁、搜尋、趨勢與商品頁。"
+    },
+    "proto": {
+     "embed": "https://embed.figma.com/proto/ArRZLLXUuGG3O0Y1lCErpu/TIDO?page-id=0%3A1&node-id=5-4&starting-point-node-id=11%3A41&embed-host=share&scaling=scale-down&content-scaling=fixed&hide-ui=1",
+     "url": "https://www.figma.com/proto/ArRZLLXUuGG3O0Y1lCErpu/TIDO?page-id=0%3A1&team_id=1519900445540282608&node-id=5-4&starting-point-node-id=11%3A41&t=HMGWeBZhrZoCALST-1",
+     "poster": "images/projects/tidoapp/ui-home.jpg"
+    },
+    "links": [
+     {
+      "kind": "figma",
+      "url": "https://www.figma.com/proto/ArRZLLXUuGG3O0Y1lCErpu/TIDO?page-id=0%3A1&team_id=1519900445540282608&node-id=5-4&starting-point-node-id=11%3A41&t=HMGWeBZhrZoCALST-1",
+      "label": {
+       "vi": "Mở prototype tương tác trên Figma",
+       "en": "Open the interactive prototype in Figma",
+       "zh": "在 Figma 開啟互動原型"
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "vi": "Giao diện",
+     "en": "Interface",
+     "zh": "介面"
+    },
+    "text": {
+     "vi": "Trang chủ, tìm kiếm, xu hướng, trang cá nhân, thông báo, sản phẩm và luồng tạo bộ lọc nhanh.",
+     "en": "Home, search, trends, profile, notifications, product and the quick-filter flow.",
+     "zh": "首頁、搜尋、趨勢、我的、通知、商品頁與自訂捷徑流程。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/tidoapp/ui-home.jpg",
+       "r": 0.462
+      },
+      {
+       "src": "images/projects/tidoapp/ui-search.jpg",
+       "r": 0.462
+      },
+      {
+       "src": "images/projects/tidoapp/ui-trend.jpg",
+       "r": 0.462
+      },
+      {
+       "src": "images/projects/tidoapp/ui-me.jpg",
+       "r": 0.462
+      },
+      {
+       "src": "images/projects/tidoapp/ui-notice.jpg",
+       "r": 0.462
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tidoapp/ui-filter-1.jpg",
+       "r": 0.621
+      },
+      {
+       "src": "images/projects/tidoapp/ui-filter-2.jpg",
+       "r": 0.468
+      },
+      {
+       "src": "images/projects/tidoapp/ui-filter-3.jpg",
+       "r": 0.557
+      },
+      {
+       "src": "images/projects/tidoapp/ui-product.jpg",
+       "r": 0.756
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Mockup",
+     "en": "Mockups",
+     "zh": "實境模擬"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/tidoapp/mock-1.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/tidoapp/mock-2.jpg",
+       "r": 1.333
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "links": [
+   {
+    "kind": "figma",
+    "url": "https://www.figma.com/proto/ArRZLLXUuGG3O0Y1lCErpu/TIDO?page-id=0%3A1&team_id=1519900445540282608&node-id=5-4&starting-point-node-id=11%3A41&t=HMGWeBZhrZoCALST-1",
+    "label": {
+     "vi": "Mở prototype tương tác trên Figma",
+     "en": "Open the interactive Figma prototype",
+     "zh": "在 Figma 開啟互動原型"
+    }
+   }
+  ],
+  "card": "images/projects/tidoapp/card.jpg"
+ },
+ {
+  "slug": "kimduyen",
+  "pinned": true,
+  "year": "2026",
+  "tags": [
+   "3d/modeling"
+  ],
+  "tools": [
+   "blender",
+   "ps"
+  ],
+  "title": {
+   "vi": "Sài Gòn Hồi Ức – Tiệm May Áo Dài 3D",
+   "en": "Saigon Memories – 3D Áo Dài Tailor Shop",
+   "zh": "西貢回憶 – 3D 奧黛裁縫店"
+  },
+  "subtitle": {
+   "vi": "Tái hiện tiệm may áo dài Sài Gòn thập niên 60–70 bằng 3D",
+   "en": "A 3D recreation of a 1960s–70s Saigon áo dài tailor shop",
+   "zh": "以 3D 重現 1960–70 年代西貢奧黛裁縫店"
+  },
+  "cover": "images/projects/kimduyen/maymay-4.jpg",
+  "description": {
+   "vi": "Dự án tái hiện một tiệm may áo dài truyền thống ở Sài Gòn những năm 1960–1970 – thời Sài Gòn được gọi là ‘Hòn ngọc Viễn Đông’, nơi vẻ thanh lịch kiểu Pháp hoà cùng nét truyền thống Việt. Mình muốn giữ lại bầu không khí yên tĩnh, tỉ mỉ và đầy hơi thở cuộc sống của thời ấy, để người xem cảm nhận được sự ân cần và tay nghề mà người thợ may gửi vào từng tà áo dài.\n\nMọi chi tiết đều bắt đầu từ nghiên cứu: phố xá và thời trang Sài Gòn xưa, chiếc máy may đạp chân, hoa văn áo dài 1960–1970, gạch bông, cửa chớp, bàn thờ, biển hiệu… rồi được chọn lọc và dựng lại trong Blender.",
+   "en": "This project recreates a traditional áo dài tailor shop in 1960s–70s Saigon – the era when the city was called the ‘Pearl of the Orient’, blending French elegance with Vietnamese tradition. I wanted to capture the quiet, meticulous, lived-in atmosphere of the time, so viewers can feel the care and craft a tailor put into every áo dài.\n\nEvery detail started with research – old Saigon streets and fashion, the treadle sewing machine, 1960–70 áo dài patterns, encaustic tiles, shutters, the family altar, shop signs – which I then curated and rebuilt in Blender.",
+   "zh": "本作品重現 1960 至 1970 年代西貢的一間傳統奧黛裁縫店。那個年代的西貢被譽為「東方之珠」，融合法式優雅與越南傳統底蘊。我想捕捉當時安靜、細膩且充滿生活感的歷史氛圍，讓大家感受到裁縫師對每一件奧黛所注入的溫度與匠心。\n\n每個細節都從研究開始：西貢的街景與時裝、腳踏縫紉機、1960–70 年代奧黛花紋、花磚、百葉窗、神桌與招牌等，經過篩選後在 Blender 中重建。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Thành phẩm",
+     "en": "Final renders",
+     "zh": "成品"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/kimduyen/maymay-4.jpg",
+       "r": 1.778
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/maymay-5.jpg",
+       "r": 1.778
+      },
+      {
+       "src": "images/projects/kimduyen/maymay-1.jpg",
+       "r": 1.778
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/maymay-6.jpg",
+       "r": 1.778
+      },
+      {
+       "src": "images/projects/kimduyen/maymay-7.jpg",
+       "r": 1.778
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/maymay-8.jpg",
+       "r": 1.778
+      },
+      {
+       "src": "images/projects/kimduyen/maymay-9.jpg",
+       "r": 1.778
+      },
+      {
+       "src": "images/projects/kimduyen/maymay-10.jpg",
+       "r": 1.778
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Nghiên cứu bối cảnh",
+     "en": "Context research",
+     "zh": "研究階段"
+    },
+    "text": {
+     "vi": "Sài Gòn thập niên 60–70: đường phố, xe cộ, biển hiệu và thời trang – áo dài song hành cùng trang phục phương Tây.",
+     "en": "Saigon in the 60s–70s: streets, vehicles, signage and fashion – áo dài alongside Western clothing.",
+     "zh": "1960–70 年代的西貢：街景、車輛、招牌與時裝——奧黛與西式服裝並存。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/kimduyen/deck-02.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/deck-03.jpg",
+       "r": 1.779
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Nghiên cứu & phân tích chi tiết",
+     "en": "Detailed research & analysis",
+     "zh": "研究與分析"
+    },
+    "text": {
+     "vi": "Từ máy may Singer, hoa văn áo dài thật thời 1960–1970, rập áo dài, ma-nơ-canh, gạch bông, cửa chớp, bàn thờ đến biển hiệu kiểu cũ – mỗi vật thể trong cảnh đều có nguồn tham khảo.",
+     "en": "From the Singer sewing machine, a real 1960–70 áo dài pattern, garment patterns and dress forms to encaustic tiles, shutters, the altar and vintage shop signs – every object in the scene has a reference.",
+     "zh": "從勝家縫紉機、1960–70 年代實物奧黛花紋、版型與人台，到花磚、百葉窗、神桌與復古招牌——場景中的每件物品都有參考依據。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/kimduyen/deck-05.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/deck-10.jpg",
+       "r": 1.779
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/deck-11.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/deck-12.jpg",
+       "r": 1.779
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/deck-13.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/deck-14.jpg",
+       "r": 1.779
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/deck-15.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/maymay-3.jpg",
+       "r": 1.958
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Quá trình dựng 3D",
+     "en": "3D process",
+     "zh": "建模過程"
+    },
+    "text": {
+     "vi": "Dựng mô hình máy may, bánh đà, khung bàn đạp, trải UV và hoàn thiện chất liệu, ánh sáng trong Blender.",
+     "en": "Modelling the sewing machine, flywheel and treadle frame, UV unwrapping and finishing materials and lighting in Blender.",
+     "zh": "在 Blender 中建立縫紉機、飛輪與腳踏架模型，展開 UV 並完成材質與燈光。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/kimduyen/deck-06.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/deck-08.jpg",
+       "r": 1.779
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/deck-07.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/deck-09.jpg",
+       "r": 1.779
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/deck-18.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/deck-19.jpg",
+       "r": 1.779
+      }
+     ],
+     [
+      {
+       "src": "images/projects/kimduyen/deck-20.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/kimduyen/maymay-2.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/kimduyen/card.jpg"
+ },
+ {
+  "slug": "coresc-smoked-tea-wood-3d",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "3d/video"
+  ],
+  "tools": [
+   "blender"
+  ],
+  "title": {
+   "vi": "CORESC Smoked Tea Wood – 3D Motion Video",
+   "en": "CORESC Smoked Tea Wood – 3D Motion Video",
+   "zh": "CORESC Smoked Tea Wood – 3D Motion Video"
+  },
+  "subtitle": {
+   "vi": "Video sản phẩm 3D",
+   "en": "3D product video",
+   "zh": "3D 產品動態影片"
+  },
+  "cover": "images/projects/coresc/perfume-motion-poster.jpg",
+  "coverVideo": "images/projects/coresc/perfume-motion.mp4",
+  "description": {
+   "vi": "Video 3D giới thiệu chai nước hoa Smoked Tea Wood của thương hiệu CORESC – dựng hình, ánh sáng và render trong Blender.",
+   "en": "A 3D product film for CORESC’s Smoked Tea Wood perfume – modeled, lit and rendered in Blender.",
+   "zh": "CORESC「Smoked Tea Wood」香水的 3D 產品影片——於 Blender 建模、打光與渲染。"
+  },
+  "related": "coresc",
+  "sections": [
+   {
+    "title": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "images": [],
+    "video": "images/projects/coresc/perfume-motion.mp4",
+    "poster": "images/projects/coresc/perfume-motion-poster.jpg"
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": ""
+ },
+ {
+  "slug": "longshan",
+  "pinned": true,
+  "year": "2026",
+  "tags": [
+   "case/research",
+   "case/uiux"
+  ],
+  "tools": [
+   "blender",
+   "ps",
+   "ai",
+   "figma",
+   "notion"
+  ],
+  "title": {
+   "vi": "Chùa Long Sơn – Website hướng dẫn lễ bái",
+   "en": "Lungshan Temple – Visit Guide Website",
+   "zh": "龍山寺 參拜導覽網站"
+  },
+  "subtitle": {
+   "vi": "Dự án nhóm · web hướng dẫn lễ bái cho khách nước ngoài lần đầu đến chùa",
+   "en": "Team project · a worship guide web app for first-time foreign visitors",
+   "zh": "團隊專案 · 為第一次來訪的外國旅客設計的參拜導覽網站"
+  },
+  "cover": "images/projects/longshan/cover.jpg",
+  "description": {
+   "vi": "Mỗi ngày chùa Long Sơn (Mạnh Giáp, Đài Bắc) đón rất nhiều khách nước ngoài. Họ muốn thử xin keo, xin xăm, nhưng không biết thứ tự lễ bái, không hiểu thẻ xăm, và quầy bùa bình an lúc nào cũng xếp hàng dài. Nhóm mình làm một website chạy trên điện thoại, nối 'lễ bái → xin xăm → bùa bình an' thành một hành trình: bản đồ 3D dẫn đường từng trạm, thẻ thần linh giải thích cách bái, xin keo và giải xăm trực tuyến bằng 6 ngôn ngữ, gợi ý bùa theo điều cầu nguyện, và cuối cùng là một tấm thẻ kỷ niệm mang về. Đây là đồ án nhóm môn Sáng tác và Tích hợp Số (數位創作與整合), gồm khảo sát thực địa, UX/UI, dựng 3D, nhân vật linh vật và lập trình front-end.",
+   "en": "Lungshan Temple in Mengjia, Taipei welcomes crowds of foreign visitors every day. They want to try divination blocks and fortune sticks, but don't know the order of worship, can't read the fortune poems, and the amulet counter always has a long queue. Our team built a mobile website that links 'worship → fortune → amulet' into one journey: a 3D map that guides you stop by stop, deity cards that explain how to pray, online divination blocks with fortune readings in 6 languages, amulet suggestions based on your wish, and a souvenir card to take home. A team project for the Digital Creation & Integration course, covering field research, UX/UI, 3D modeling, a mascot (IP) and front-end development.",
+   "zh": "艋舺龍山寺每天湧入大量外國旅客。他們想體驗擲筊、求籤，卻不知道參拜順序、看不懂籤詩，平安符櫃台前也總是大排長龍。我們把「參拜 → 求籤 → 平安符」串成一條手機旅程：3D 地圖帶路、神明卡說明怎麼拜、線上擲筊與 6 語解籤、依祈願推薦平安符，最後帶走一張有特色的紀念卡。本專案為「數位創作與整合」課程的團隊作品，涵蓋田野研究、UX/UI、3D 建模、吉祥物 IP 與前端製作。"
+  },
+  "keywords": {
+   "vi": "Chùa Long Sơn · Hướng dẫn lễ bái · UX/UI · 3D · Dự án nhóm",
+   "en": "Lungshan Temple · Visit guide · UX/UI · 3D · Team project",
+   "zh": "龍山寺 · 參拜導覽 · UX/UI · 3D · 團隊專案"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Đồ án nhóm môn Sáng tác và Tích hợp Số",
+     "en": "Team project – Digital Creation & Integration course",
+     "zh": "團隊專案 · 數位創作與整合課程"
+    }
+   },
+   {
+    "k": {
+     "vi": "Thành viên",
+     "en": "Team",
+     "zh": "團隊"
+    },
+    "v": {
+     "vi": "阮玉仁 · 顏宇沛 · 卓紫晞 · 阮玉映",
+     "en": "阮玉仁 · 顏宇沛 · 卓紫晞 · 阮玉映",
+     "zh": "阮玉仁 · 顏宇沛 · 卓紫晞 · 阮玉映"
+    }
+   },
+   {
+    "k": {
+     "vi": "Thời gian",
+     "en": "Period",
+     "zh": "期間"
+    },
+    "v": {
+     "vi": "10/2026 – 12/2026",
+     "en": "Oct – Dec 2026",
+     "zh": "2026.10 – 2026.12"
+    }
+   },
+   {
+    "k": {
+     "vi": "Phạm vi nhóm",
+     "en": "Team scope",
+     "zh": "負責範圍"
+    },
+    "v": {
+     "vi": "Khảo sát thực địa · UX/UI · Thiết kế hình ảnh · 3D · IP · Front-end",
+     "en": "Field research · UX/UI · Visual design · 3D · IP · Front-end",
+     "zh": "田野研究 · UX/UI · 視覺設計 · 3D · IP · 前端"
+    }
+   },
+   {
+    "k": {
+     "vi": "Kết quả",
+     "en": "Outcome",
+     "zh": "成果"
+    },
+    "v": {
+     "vi": "6 ngôn ngữ · 4 tuyến cầu nguyện · 7 trạm",
+     "en": "6 languages · 4 wish routes · 7 stops",
+     "zh": "6 種語言 · 4 條祈願路線 · 7 站參拜旅程"
+    }
+   }
+  ],
+  "links": [],
+  "sections": [
+   {
+    "title": {
+     "vi": "Toàn bộ case study",
+     "en": "Full case study",
+     "zh": "完整專案簡報"
+    },
+    "text": {
+     "vi": "Từ khảo sát thực địa, chân dung người dùng, nhận diện thương hiệu và linh vật 'Tiểu Long', dựng 3D chùa theo tỉ lệ, đến các vòng thử nghiệm và giao diện cuối cùng.",
+     "en": "From field research and personas to the brand identity and the 'Little Dragon' mascot, the scaled 3D temple model, test iterations and the final interface.",
+     "zh": "從田野調查、使用者輪廓、CIS 識別與吉祥物「小龍」，到依比例重建的 3D 龍山寺、多輪實測迭代與最終介面。"
+    },
+    "seam": true,
+    "rows": [
+     [
+      {
+       "src": "images/projects/longshan/case/p01.jpg",
+       "r": 0.5719
+      }
+     ],
+     [
+      {
+       "src": "images/projects/longshan/case/p02.jpg",
+       "r": 0.6146
+      }
+     ],
+     [
+      {
+       "src": "images/projects/longshan/case/p03.jpg",
+       "r": 0.5988
+      }
+     ],
+     [
+      {
+       "src": "images/projects/longshan/case/p04.jpg",
+       "r": 0.6613
+      }
+     ],
+     [
+      {
+       "src": "images/projects/longshan/case/p05.jpg",
+       "r": 0.7995
+      }
+     ],
+     [
+      {
+       "src": "images/projects/longshan/case/p06.jpg",
+       "r": 0.5863
+      }
+     ],
+     [
+      {
+       "src": "images/projects/longshan/case/p07.jpg",
+       "r": 0.5785
+      }
+     ],
+     [
+      {
+       "src": "images/projects/longshan/case/p08.jpg",
+       "r": 0.8872
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": false,
+  "card": "",
+  "cta": {
+   "icon": "images/projects/longshan/logo-icon.png",
+   "url": "https://tidone1012-code.github.io/longshan-guide/",
+   "title": {
+    "vi": "Trải nghiệm trực tiếp website",
+    "en": "Try the live website",
+    "zh": "實際體驗參拜導覽網站"
+   },
+   "note": {
+    "vi": "Mở trên điện thoại để đi thử một lượt lễ bái chùa Long Sơn.",
+    "en": "Best on your phone – walk through a Lungshan Temple visit.",
+    "zh": "建議用手機開啟，走一次龍山寺參拜旅程。"
+   },
+   "btn": {
+    "vi": "Mở website",
+    "en": "Open website",
+    "zh": "開啟網站"
+   }
+  },
+  "landscape": true,
+  "ctaMore": [
+   {
+    "icon": "images/tools/behance.png",
+    "url": "https://www.behance.net/gallery/260253287/-LUNGSHAN-TEMPLE-VISIT-GUIDE",
+    "title": {
+     "vi": "Xem trên Behance",
+     "en": "View on Behance",
+     "zh": "在 Behance 查看"
+    },
+    "note": {
+     "vi": "Bấm để xem toàn bộ dự án.",
+     "en": "Click to see the full project.",
+     "zh": "點此查看完整專案。"
+    },
+    "btn": {
+     "vi": "Behance",
+     "en": "Behance",
+     "zh": "Behance"
+    }
+   },
+   {
+    "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff0033'/%3E%3Cpath d='M12.5 10.5v11l9.5-5.5z' fill='%23fff'/%3E%3C/svg%3E",
+    "url": "https://www.youtube.com/watch?v=RLEb3hYD030",
+    "title": {
+     "vi": "Xem video dự án",
+     "en": "Watch the project video",
+     "zh": "觀看專案影片"
+    },
+    "note": {
+     "vi": "Bấm để xem trên YouTube.",
+     "en": "Click to watch on YouTube.",
+     "zh": "點此在 YouTube 觀看。"
+    },
+    "btn": {
+     "vi": "YouTube",
+     "en": "YouTube",
+     "zh": "YouTube"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "logos",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "graphic/logo"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "Tuyển tập logo",
+   "en": "Logo Collection",
+   "zh": "標誌設計合集"
+  },
+  "subtitle": {
+   "vi": "Các logo mình đã thiết kế",
+   "en": "Logos I have designed",
+   "zh": "我設計過的標誌"
+  },
+  "cover": "images/projects/logos/cover.jpg",
+  "description": {
+   "vi": "Tập hợp các logo mình đã thiết kế cho thương hiệu cá nhân, đồ án và dự án thương hiệu: từ hương thơm, mỹ phẩm, đồ uống đến logistics, ứng dụng và hệ thống nhận diện của khoa. Bấm vào từng logo để xem dự án đầy đủ.",
+   "en": "A collection of logos I have designed for my personal brand, coursework and brand projects – from fragrance, skincare and drinks to logistics, an app and a university department identity. Tap a logo to open the full project.",
+   "zh": "收錄我為個人品牌、課程與品牌專案設計的標誌：從香氛、保養品、茶飲，到物流、App 與系所識別。點選標誌即可查看完整專案。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Số lượng",
+     "en": "Count",
+     "zh": "數量"
+    },
+    "v": {
+     "vi": "10 logo",
+     "en": "10 logos",
+     "zh": "10 款標誌"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Logo",
+     "en": "Logos",
+     "zh": "標誌"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [],
+    "logos": [
+     {
+      "src": "images/projects/logos/ren.png",
+      "name": "REN",
+      "sub": {
+       "vi": "Logo cá nhân",
+       "en": "Personal logo",
+       "zh": "個人標誌"
+      },
+      "project": "",
+      "w": "sq"
+     },
+     {
+      "src": "images/projects/logos/coresc.png",
+      "name": "CORESC",
+      "sub": {
+       "vi": "Hương thơm",
+       "en": "Fragrance",
+       "zh": "香氛品牌"
+      },
+      "project": "coresc",
+      "mono": true,
+      "w": "sq"
+     },
+     {
+      "src": "images/projects/logos/cytera.png",
+      "name": "Cytéra",
+      "sub": {
+       "vi": "Mỹ phẩm",
+       "en": "Skincare",
+       "zh": "保養品牌"
+      },
+      "project": "cytera",
+      "mono": true,
+      "tint": "cyt",
+      "w": "wide"
+     },
+     {
+      "src": "images/projects/logos/metlform.png",
+      "name": "METLFORM",
+      "sub": {
+       "vi": "Bật lửa kim loại",
+       "en": "Metal lighter",
+       "zh": "金屬打火機"
+      },
+      "project": "metlform",
+      "mono": true,
+      "w": "wide"
+     },
+     {
+      "src": "images/projects/logos/tisdo.png",
+      "name": "TISD·O",
+      "sub": {
+       "vi": "Studio thiết kế",
+       "en": "Design studio",
+       "zh": "設計工作室"
+      },
+      "project": "tisdo",
+      "mono": true,
+      "w": "wide"
+     },
+     {
+      "src": "images/projects/logos/glidex.png",
+      "name": "Glidex",
+      "sub": {
+       "vi": "Logistics",
+       "en": "Logistics",
+       "zh": "物流品牌"
+      },
+      "project": "glidex",
+      "tile": "dark",
+      "w": "wide"
+     },
+     {
+      "src": "images/projects/logos/chawang.png",
+      "name": "茶王 Tea King",
+      "sub": {
+       "vi": "Trà",
+       "en": "Tea",
+       "zh": "茶飲品牌"
+      },
+      "project": "chawang",
+      "w": "sq"
+     },
+     {
+      "src": "images/projects/logos/meowment.png",
+      "name": "MEOWMENT",
+      "sub": {
+       "vi": "Thương hiệu thú cưng",
+       "en": "Pet brand",
+       "zh": "寵物品牌"
+      },
+      "project": "",
+      "w": "sq"
+     },
+     {
+      "src": "images/projects/logos/dmd.png",
+      "name": "DMD 系標",
+      "sub": {
+       "vi": "Khoa Thiết kế Truyền thông Số",
+       "en": "Dept. of Digital Media Design",
+       "zh": "數位媒體設計學系"
+      },
+      "project": "dmd",
+      "w": "sq"
+     },
+     {
+      "src": "images/projects/logos/tido.png",
+      "name": "TIDO",
+      "sub": {
+       "vi": "Ứng dụng đồ cũ",
+       "en": "Second-hand app",
+       "zh": "二手服飾 App"
+      },
+      "project": "tidoapp",
+      "w": "sq"
+     }
+    ]
+   },
+   {
+    "title": {
+     "vi": "Từng logo",
+     "en": "Logo by logo",
+     "zh": "逐一呈現"
+    },
+    "text": {
+     "vi": "Bên trái là logo trên nền đen, bên phải là logo khi đưa vào ứng dụng thực tế.",
+     "en": "Left: the mark on black. Right: the mark in use.",
+     "zh": "左為黑底標誌，右為實際應用情境。"
+    },
+    "rows": [],
+    "logoShow": [
+     {
+      "key": "ren",
+      "mono": "images/projects/logos/mono/ren-chrome.png",
+      "w": "sq",
+      "name": "REN",
+      "sub": {
+       "vi": "Logo cá nhân",
+       "en": "Personal logo",
+       "zh": "個人標誌"
+      },
+      "project": "",
+      "mock": "images/projects/logos/mk/ren.jpg",
+      "img": true,
+      "mbg": "#ebece7"
+     },
+     {
+      "key": "coresc",
+      "mono": "images/projects/logos/mono/coresc.png",
+      "w": "sq",
+      "name": "CORESC",
+      "sub": {
+       "vi": "Hương thơm",
+       "en": "Fragrance",
+       "zh": "香氛品牌"
+      },
+      "project": "coresc",
+      "mock": "images/projects/logos/mk/coresc.jpg",
+      "mbg": "#1a0b02"
+     },
+     {
+      "key": "cytera",
+      "mono": "images/projects/logos/mono/cytera.png",
+      "w": "wide",
+      "name": "Cytéra",
+      "sub": {
+       "vi": "Mỹ phẩm",
+       "en": "Skincare",
+       "zh": "保養品牌"
+      },
+      "project": "cytera",
+      "mock": "images/projects/logos/mk/cytera.jpg",
+      "mbg": "#18226e"
+     },
+     {
+      "key": "metlform",
+      "mono": "images/projects/logos/mono/metlform.png",
+      "w": "wide",
+      "name": "METLFORM",
+      "sub": {
+       "vi": "Bật lửa kim loại",
+       "en": "Metal lighter",
+       "zh": "金屬打火機"
+      },
+      "project": "metlform",
+      "mock": "images/projects/logos/mk/metlform.jpg",
+      "mbg": "#7e8079"
+     },
+     {
+      "key": "tisdo",
+      "mono": "images/projects/logos/mono/tisdo.png",
+      "w": "wide",
+      "name": "TISD·O",
+      "sub": {
+       "vi": "Studio thiết kế",
+       "en": "Design studio",
+       "zh": "設計工作室"
+      },
+      "project": "tisdo",
+      "mock": "images/projects/logos/mk/tisdo.jpg",
+      "mbg": "#383733"
+     },
+     {
+      "key": "glidex",
+      "mono": "images/projects/logos/mono/glidex.png",
+      "w": "wide",
+      "name": "Glidex",
+      "sub": {
+       "vi": "Logistics",
+       "en": "Logistics",
+       "zh": "物流品牌"
+      },
+      "project": "glidex",
+      "mock": "images/projects/glidex/glidex-4.jpg",
+      "mbg": "#d15219"
+     },
+     {
+      "key": "chawang",
+      "mono": "images/projects/logos/mono/chawang.png",
+      "w": "sq",
+      "name": "茶王 Tea King",
+      "sub": {
+       "vi": "Trà",
+       "en": "Tea",
+       "zh": "茶飲品牌"
+      },
+      "project": "chawang",
+      "mock": "images/projects/logos/mk/chawang.jpg",
+      "mbg": "#cbe3b1"
+     },
+     {
+      "key": "meowment",
+      "mono": "images/projects/logos/mono/meowment.png",
+      "w": "sq",
+      "name": "MEOWMENT",
+      "sub": {
+       "vi": "Thương hiệu thú cưng",
+       "en": "Pet brand",
+       "zh": "寵物品牌"
+      },
+      "project": "",
+      "mock": "images/projects/logos/meowment.png",
+      "fit": "icon",
+      "mbg": "#f3ece0"
+     },
+     {
+      "key": "dmd",
+      "mono": "images/projects/logos/mono/dmd.png",
+      "w": "sq",
+      "name": "DMD 系標",
+      "sub": {
+       "vi": "Khoa Thiết kế Truyền thông Số",
+       "en": "Dept. of Digital Media Design",
+       "zh": "數位媒體設計學系"
+      },
+      "project": "dmd",
+      "mock": "images/projects/logos/mk/dmd.jpg",
+      "mbg": "#e1e1e1"
+     },
+     {
+      "key": "tido",
+      "mono": "images/projects/logos/mono/tido.png",
+      "w": "sq",
+      "name": "TIDO",
+      "sub": {
+       "vi": "Ứng dụng đồ cũ",
+       "en": "Second-hand app",
+       "zh": "二手服飾 App"
+      },
+      "project": "tidoapp",
+      "mock": "images/projects/logos/mk/tido.jpg",
+      "mbg": "#ffffff"
+     }
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": false,
+  "card": "",
+  "coverFit": "contain"
+ },
+ {
+  "slug": "nhatbinh",
+  "pinned": true,
+  "year": "2025",
+  "tags": [
+   "graphic/poster",
+   "graphic/infographic",
+   "illus/vector"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "Áo Nhật Bình – Infographic Poster",
+   "en": "Áo Nhật Bình – Infographic Poster",
+   "zh": "日平衣 – 資訊圖表海報"
+  },
+  "subtitle": {
+   "vi": "Poster infographic về lễ phục cung đình triều Nguyễn",
+   "en": "Infographic poster on a Nguyễn-dynasty court robe",
+   "zh": "阮朝宮廷禮服資訊圖表海報"
+  },
+  "cover": "images/projects/nhatbinh/cover-frame.jpg",
+  "description": {
+   "vi": "Áo Nhật Bình là lễ phục cung đình xuất hiện cuối thế kỷ 18 dưới triều Nguyễn, dành cho nữ giới hoàng tộc trong lễ tế, hôn lễ và yến tiệc. Áo có cổ vuông, tay rộng, xẻ hai bên, thêu hoa văn và đi kèm dải nhiễu nhiều màu. Mình thiết kế poster infographic giới thiệu cấu tạo áo, phụ kiện, các bước mặc, màu sắc theo ngũ hành và hoa văn. Nhân vật trung tâm được minh hoạ theo phong cách tranh cổ, tham khảo bức ‘Tiệc trà’ của hoạ sĩ Mai Trung Thứ.",
+   "en": "Áo Nhật Bình is a court robe that appeared in the late 18th century under the Nguyễn dynasty, worn by royal women at ceremonies, weddings and banquets. It has a square collar, wide sleeves and side slits, rich embroidery and a multicoloured sash. I designed an infographic poster covering its structure, accessories, dressing steps, five-element colours and motifs. The central figure is illustrated in the style of classical painting, referencing ‘The Tea Party’ by Vietnamese painter Mai Trung Thứ.",
+   "zh": "日平衣為十八世紀末阮朝出現之宮廷禮服，專供皇族女性於祭典、婚禮與宴會等正式場合穿著。其具有方形領口、寬大袖口與兩側開衩的衣身，衣身繡有華麗圖案，並配有色彩鮮明的「繫帶」。我設計了一張資訊圖表海報，介紹服裝結構、配件、穿著步驟、五行色彩與紋樣。中央角色以古畫風格繪製，參考越南畫家梅忠恕的作品《茶會》。"
+  },
+  "keywords": {
+   "vi": "Triều Nguyễn · Trang phục truyền thống · Infographic · Ngũ hành",
+   "en": "Nguyễn dynasty · Traditional costume · Infographic · Five elements",
+   "zh": "阮朝 · 傳統服裝 · 資訊圖表 · 五行"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án học tập",
+     "en": "Academic project",
+     "zh": "課程專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Tư liệu lịch sử",
+     "en": "Historical references",
+     "zh": "歷史資料"
+    },
+    "text": {
+     "vi": "Ảnh tư liệu về áo Nhật Bình trong hoàng tộc triều Nguyễn, dùng làm tham khảo khi thiết kế.",
+     "en": "Archival photos of the Nhật Bình robe worn by the Nguyễn royal family, used as reference.",
+     "zh": "阮朝皇族身穿日平衣的歷史照片，作為設計參考。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/nhatbinh/ref-1.jpg",
+       "r": 1.488
+      },
+      {
+       "src": "images/projects/nhatbinh/ref-2.jpg",
+       "r": 0.666
+      },
+      {
+       "src": "images/projects/nhatbinh/ref-3.jpg",
+       "r": 0.662
+      },
+      {
+       "src": "images/projects/nhatbinh/ref-4.jpg",
+       "r": 0.736
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Minh hoạ & yếu tố thiết kế",
+     "en": "Illustration & design elements",
+     "zh": "插畫與設計元素"
+    },
+    "text": {
+     "vi": "Nhân vật trung tâm, áo Nhật Bình, khung tiêu đề và sơ đồ ngũ hành.",
+     "en": "The central figure, the robe, title frames and the five-element diagram.",
+     "zh": "中央人物、日平衣、標題框與五行圖。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/nhatbinh/figure.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/nhatbinh/robe.jpg",
+       "r": 1.007
+      },
+      {
+       "src": "images/projects/nhatbinh/title.jpg",
+       "r": 0.707
+      }
+     ],
+     [
+      {
+       "src": "images/projects/nhatbinh/wuxing.jpg",
+       "r": 1.006
+      },
+      {
+       "src": "images/projects/nhatbinh/fan-frame.jpg",
+       "r": 1.673
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Poster & mockup",
+     "en": "Poster & mockups",
+     "zh": "海報與實境模擬"
+    },
+    "text": {
+     "vi": "Poster hoàn chỉnh và bảng trình bày phong cách hình ảnh.",
+     "en": "The finished poster and the visual-style board.",
+     "zh": "完整海報與視覺風格說明。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/nhatbinh/cover-frame.jpg",
+       "r": 1.333
+      }
+     ],
+     [
+      {
+       "src": "images/projects/nhatbinh/board-style.jpg",
+       "r": 0.239
+      },
+      {
+       "src": "images/projects/nhatbinh/poster.jpg",
+       "r": 0.706
+      }
+     ],
+     [
+      {
+       "src": "images/projects/nhatbinh/mock-blue.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/nhatbinh/mock-grey.jpg",
+       "r": 1.333
+      }
+     ],
+     [
+      {
+       "src": "images/projects/nhatbinh/mock-roll.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/nhatbinh/mock-stone.jpg",
+       "r": 1.333
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "links": [
+   {
+    "kind": "behance",
+    "url": "https://www.behance.net/gallery/228179757/INFOGRAPHIC-DESIGN-NGOC-NHAN-(",
+    "label": {
+     "vi": "Xem dự án trên Behance",
+     "en": "View on Behance",
+     "zh": "在 Behance 上查看"
+    }
+   }
+  ],
+  "card": "images/projects/nhatbinh/card.jpg"
+ },
+ {
+  "slug": "daingan",
+  "pinned": false,
+  "year": "2023",
+  "tags": [
+   "graphic/poster"
+  ],
+  "tools": [
+   "ps"
+  ],
+  "title": {
+   "vi": "Đại Ngàn – Movie Poster",
+   "en": "Đại Ngàn – Movie Poster",
+   "zh": "Đại Ngàn – 電影海報"
+  },
+  "subtitle": {
+   "vi": "Poster Photoshop manipulation cho truyện kinh dị núi rừng Tây Nguyên",
+   "en": "Photoshop manipulation poster for a Central Highlands horror story",
+   "zh": "中部高原恐怖故事的 Photoshop 合成海報"
+  },
+  "cover": "images/projects/daingan/poster-3.jpg",
+  "description": {
+   "vi": "Poster Photoshop manipulation cho câu chuyện kinh dị về núi rừng Đại Ngàn Tây Nguyên. Ý tưởng đến từ những truyền thuyết và chuyện ma rừng thiêng nước độc ở vùng đất Tây Nguyên, Việt Nam. Mình ghép nhiều lớp ảnh, ánh sáng xanh lục ma mị và màn sương để tạo nên một khu rừng vừa hùng vĩ vừa rùng rợn.",
+   "en": "A Photoshop manipulation poster for a horror story set in the vast Đại Ngàn forests of Vietnam's Central Highlands. The idea comes from legends and ghost tales of the region's sacred, dangerous forests. I blended many photo layers, eerie green light and mist to create a forest that is both majestic and chilling.",
+   "zh": "以 Photoshop 合成技法製作的海報，講述越南中部高原「Đại Ngàn」深山老林的恐怖故事。靈感來自當地關於神祕山林的傳說與鬼故事。我以多層影像合成、詭譎的綠光與霧氣，營造出既壯闊又令人毛骨悚然的森林。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Poster",
+     "en": "Poster",
+     "zh": "海報"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/daingan/poster-3.jpg",
+       "r": 0.632
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/daingan/card.jpg"
+ },
+ {
+  "slug": "aicap",
+  "pinned": true,
+  "year": "2025",
+  "tags": [
+   "case/research",
+   "graphic/infographic"
+  ],
+  "tools": [
+   "ai",
+   "ps",
+   "id"
+  ],
+  "title": {
+   "vi": "Ancient Egypt – Pyramids & Mummies",
+   "en": "Ancient Egypt – Pyramids & Mummies",
+   "zh": "Ancient Egypt – Pyramids & Mummies"
+  },
+  "subtitle": {
+   "vi": "Bộ infographic gồm 2 poster và sổ tay 22 trang",
+   "en": "Two infographic posters and a 22-page booklet",
+   "zh": "兩張資訊圖表海報與 22 頁手冊"
+  },
+  "cover": "images/projects/aicap/poster-pyramid.jpg",
+  "description": {
+   "vi": "Bộ infographic về Ai Cập cổ đại gồm hai poster và một cuốn sổ tay 22 trang. Poster thứ nhất kể về kim tự tháp Giza: các mốc thời gian, vị trí, liên hệ với thiên văn và cấu trúc bên trong. Poster thứ hai giải thích quy trình làm xác ướp qua từng bước, từ dụng cụ, bình đựng nội tạng đến quan tài. Mình vẽ minh hoạ vector, dùng tông vàng cát và hoa văn Ai Cập. Sổ tay mở rộng nội dung hai poster, cuối sổ có mã QR để xem thêm.",
+   "en": "An infographic set on ancient Egypt: two posters and a 22-page booklet. The first poster covers the Giza pyramids – key dates, location, astronomical alignment and inner structure. The second explains mummification step by step, from the tools and canopic jars to the coffin. I drew vector illustrations in sandy gold tones with Egyptian ornaments. The booklet expands on both posters and ends with a QR code for more content.",
+   "zh": "以古埃及為主題的資訊圖表系列，包含兩張海報與一本 22 頁手冊。第一張海報介紹吉薩金字塔：重要時間節點、位置、與天文的關係及內部結構；第二張海報逐步說明木乃伊製作過程，從工具、卡諾卜罈到棺木。我以向量插畫繪製，採用沙金色調與埃及紋樣。手冊延伸兩張海報的內容，最後附有 QR code 供延伸閱讀。"
+  },
+  "keywords": {
+   "vi": "Ai Cập cổ đại · Kim tự tháp · Xác ướp · Infographic",
+   "en": "Ancient Egypt · Pyramids · Mummies · Infographic",
+   "zh": "古埃及 · 金字塔 · 木乃伊 · 資訊圖表"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án học tập",
+     "en": "Academic project",
+     "zh": "課程專案"
+    }
+   },
+   {
+    "k": {
+     "vi": "Ấn phẩm",
+     "en": "Deliverables",
+     "zh": "成品"
+    },
+    "v": {
+     "vi": "2 poster · sổ tay 22 trang",
+     "en": "2 posters · 22-page booklet",
+     "zh": "2 張海報 · 22 頁手冊"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Poster",
+     "en": "Posters",
+     "zh": "海報"
+    },
+    "text": {
+     "vi": "Kim tự tháp Giza và quy trình làm xác ướp.",
+     "en": "The Giza pyramids and the mummification process.",
+     "zh": "吉薩金字塔與木乃伊製作。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/aicap/poster-pyramid.jpg",
+       "r": 0.706
+      },
+      {
+       "src": "images/projects/aicap/poster-mummy.jpg",
+       "r": 0.706
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Mockup",
+     "en": "Mockups",
+     "zh": "實境模擬"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/aicap/mock-easel.jpg",
+       "r": 1.333
+      }
+     ],
+     [
+      {
+       "src": "images/projects/aicap/mock-roll.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/aicap/mock-pyramid.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/aicap/mock-mummy.jpg",
+       "r": 1.333
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Sổ tay",
+     "en": "Booklet",
+     "zh": "手冊"
+    },
+    "text": {
+     "vi": "Lật từng trang để xem toàn bộ 22 trang sổ tay. Bạn cũng có thể quét mã QR hoặc mở bản lật trang trực tuyến.",
+     "en": "Flip through all 22 pages of the booklet. You can also scan the QR code or open the online flipbook.",
+     "zh": "可直接翻閱手冊全部 22 頁，也可掃描 QR code 或開啟線上翻頁版。"
+    },
+    "rows": [],
+    "flip": {
+     "pages": [
+      "images/projects/aicap/flip/p-01.jpg",
+      "images/projects/aicap/flip/p-02.jpg",
+      "images/projects/aicap/flip/p-03.jpg",
+      "images/projects/aicap/flip/p-04.jpg",
+      "images/projects/aicap/flip/p-05.jpg",
+      "images/projects/aicap/flip/p-06.jpg",
+      "images/projects/aicap/flip/p-07.jpg",
+      "images/projects/aicap/flip/p-08.jpg",
+      "images/projects/aicap/flip/p-09.jpg",
+      "images/projects/aicap/flip/p-10.jpg",
+      "images/projects/aicap/flip/p-11.jpg",
+      "images/projects/aicap/flip/p-12.jpg",
+      "images/projects/aicap/flip/p-13.jpg",
+      "images/projects/aicap/flip/p-14.jpg",
+      "images/projects/aicap/flip/p-15.jpg",
+      "images/projects/aicap/flip/p-16.jpg",
+      "images/projects/aicap/flip/p-17.jpg",
+      "images/projects/aicap/flip/p-18.jpg",
+      "images/projects/aicap/flip/p-19.jpg",
+      "images/projects/aicap/flip/p-20.jpg",
+      "images/projects/aicap/flip/p-21.jpg",
+      "images/projects/aicap/flip/p-22.jpg"
+     ],
+     "url": "https://online.fliphtml5.com/kmvep/wods/",
+     "qr": "images/projects/aicap/qr.png",
+     "note": {
+      "vi": "Quét mã để đọc sổ tay trên điện thoại",
+      "en": "Scan to read the booklet on your phone",
+      "zh": "掃描即可用手機閱讀手冊"
+     }
+    }
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "links": [
+   {
+    "kind": "behance",
+    "url": "https://www.behance.net/gallery/228186461/-INFOGRAPHIC-DESIGN-NGOC-NHAN-()",
+    "label": {
+     "vi": "Xem dự án trên Behance",
+     "en": "View on Behance",
+     "zh": "在 Behance 上查看"
+    }
+   }
+  ],
+  "card": "images/projects/aicap/card.jpg"
+ },
+ {
+  "slug": "tisdo",
+  "pinned": false,
+  "year": "2023",
+  "tags": [
+   "case/branding"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "TISD·O – Fashion Brand Identity",
+   "en": "TISD·O – Fashion Brand Identity",
+   "zh": "TISD·O – Fashion Brand Identity"
+  },
+  "subtitle": {
+   "vi": "Nhận diện thương hiệu thời trang cá nhân",
+   "en": "Identity for a personal fashion brand",
+   "zh": "個人時尚品牌識別"
+  },
+  "cover": "images/projects/tisdo/laptop.jpg",
+  "description": {
+   "vi": "TISD·O là thương hiệu thời trang cá nhân mình xây dựng từ chính biệt danh Tí Đô. Thương hiệu theo đuổi phong cách tối giản, chỉ dùng hai màu đen – trắng và lấy cảm hứng từ vũ trụ, với tinh thần ‘Universe & fashion are moving’.\n\nDự án là một hệ thống nhận diện hoàn chỉnh: từ logo, hoạ tiết, biển hiệu cửa hàng, nhãn mác, hộp và túi, đến bộ sưu tập áo đầu tiên và chiến dịch quảng bá trên mạng xã hội.",
+   "en": "TISD·O is a personal fashion brand built from my nickname, Tí Đô. It pursues a minimal style in black and white only, inspired by the universe – ‘Universe & fashion are moving’.\n\nThe project is a complete identity system: logo, pattern, store signage, labels, boxes and bags, through to the first apparel collection and a social media campaign.",
+   "zh": "TISD·O 是以我的暱稱「Tí Đô」打造的個人時尚品牌，追求極簡風格，僅使用黑白兩色，並以宇宙為靈感——「Universe & fashion are moving」。\n\n本專案是一套完整的品牌識別系統：從標誌、圖紋、店面招牌、吊牌標籤、包裝盒與提袋，到首個服裝系列與社群宣傳活動。"
+  },
+  "keywords": {
+   "vi": "Thời trang · Tối giản · Nhật thực · Đen trắng",
+   "en": "Fashion · Minimal · Solar eclipse · Black & white",
+   "zh": "時尚 · 極簡 · 日蝕 · 黑白"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thương hiệu của chính mình",
+     "en": "Personal project – my own brand",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Logo & ý tưởng",
+     "en": "Logo & concept",
+     "zh": "標誌與概念"
+    },
+    "text": {
+     "vi": "Tên gọi đến từ thứ tự gõ Telex tiếng Việt: Tí Đô → TISDDOO → TISD·O. Biểu tượng giản lược từ hai chữ D và O mang hai lớp nghĩa: một là nhật thực, khi mặt trăng che mặt trời; hai là cổ áo và hàng cúc. Bản logo tinh gọn được dùng cho nhãn mác, bao bì và mạng xã hội.",
+     "en": "The name comes from the Vietnamese Telex typing order: Tí Đô → TISDDOO → TISD·O. The simplified mark built from the letters D and O has two meanings: a solar eclipse, as the moon covers the sun, and a shirt collar with its row of buttons. The compact logo is used on labels, packaging and social media.",
+     "zh": "名稱來自越南語 Telex 輸入法的打字順序：Tí Đô → TISDDOO → TISD·O。由 D 與 O 構成的簡化標誌具有雙重意涵：一是日蝕——月亮遮住太陽；二是衣領與一排鈕扣。精簡版標誌應用於吊牌、包裝與社群媒體。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/tisdo/logo-compact.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/tisdo/logo-icon.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/tisdo/symbol.jpg",
+       "r": 1.842
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tisdo/concept.jpg",
+       "r": 2.071
+      },
+      {
+       "src": "images/projects/tisdo/pattern.jpg",
+       "r": 1.364
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Ứng dụng nhận diện",
+     "en": "Brand applications",
+     "zh": "品牌應用"
+    },
+    "text": {
+     "vi": "Biển hiệu cửa hàng, nhãn mác, hộp, túi, thiệp và sticker.",
+     "en": "Store signage, labels, boxes, bags, cards and stickers.",
+     "zh": "店面招牌、標籤、盒子、提袋、卡片與貼紙。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/tisdo/sign-store.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/tisdo/sign-street.jpg",
+       "r": 1.5
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tisdo/labels4.jpg",
+       "r": 2.0
+      },
+      {
+       "src": "images/projects/tisdo/label.jpg",
+       "r": 1.4
+      },
+      {
+       "src": "images/projects/tisdo/hangtag.jpg",
+       "r": 0.667
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tisdo/box-fabric.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/tisdo/box-black.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/tisdo/bag.jpg",
+       "r": 1.499
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tisdo/cards.jpg",
+       "r": 1.345
+      },
+      {
+       "src": "images/projects/tisdo/sticker.jpg",
+       "r": 2.145
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Sản phẩm",
+     "en": "Products",
+     "zh": "產品"
+    },
+    "text": {
+     "vi": "Áo thun, áo khoác và hình in cho bộ sưu tập đầu tiên.",
+     "en": "T-shirts, a jacket and graphic prints for the first collection.",
+     "zh": "首個系列的 T 恤、外套與印花圖像。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/tisdo/tee-valak.jpg",
+       "r": 0.9
+      },
+      {
+       "src": "images/projects/tisdo/jacket.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/tisdo/tee-white.jpg",
+       "r": 0.9
+      },
+      {
+       "src": "images/projects/tisdo/tee-black.jpg",
+       "r": 0.9
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Chiến dịch & Social",
+     "en": "Campaign & social",
+     "zh": "宣傳與社群"
+    },
+    "text": {
+     "vi": "Poster, billboard, website và bài đăng Instagram.",
+     "en": "Posters, billboard, website and Instagram posts.",
+     "zh": "海報、看板、網站與 Instagram 貼文。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/tisdo/laptop.jpg",
+       "r": 1.556
+      },
+      {
+       "src": "images/projects/tisdo/billboard.jpg",
+       "r": 1.5
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tisdo/poster-street.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/tisdo/poster-model.jpg",
+       "r": 0.688
+      },
+      {
+       "src": "images/projects/tisdo/eclipse.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/tisdo/social-1.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/tisdo/social-2.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/tisdo/social-3.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/tisdo/card.jpg"
+ },
+ {
+  "slug": "thanhlong",
+  "pinned": false,
+  "year": "2023",
+  "tags": [
+   "graphic/packaging"
+  ],
+  "tools": [
+   "ps"
+  ],
+  "title": {
+   "vi": "Soda Thanh Long – Packaging Design",
+   "en": "Dragon Fruit Soda – Packaging Design",
+   "zh": "火龍果汽水 – 包裝設計"
+  },
+  "subtitle": {
+   "vi": "Thiết kế lon nước ngọt có ga vị thanh long",
+   "en": "Can design for a dragon-fruit soda",
+   "zh": "火龍果口味汽水罐包裝"
+  },
+  "cover": "images/projects/thanhlong/green-pattern.jpg",
+  "description": {
+   "vi": "TISDOO là nước ngọt có ga vị thanh long, lon 250ml, với thông điệp ‘Lần đầu tiên xuất hiện soda có vị thanh long’. Bao bì có hai phiên bản: hồng cho bản thường và xanh đậm cho bản không đường. Hoạ tiết được vẽ từ ruột, vỏ và tai lá của trái thanh long, phối hồng và xanh lá để tạo cảm giác tươi mát, nhiệt đới.",
+   "en": "TISDOO is a 250ml dragon-fruit soda, launched with the message ‘The first soda that tastes like dragon fruit’. The can comes in two versions: pink for the regular drink and deep green for the sugar-free one. The pattern is drawn from the flesh, skin and leafy scales of the dragon fruit, pairing pink and green for a fresh, tropical feel.",
+   "zh": "TISDOO 是一款 250ml 火龍果口味汽水，主打「第一款火龍果口味汽水」。包裝分為兩個版本：粉紅色為一般款，深綠色為無糖款。圖紋取材自火龍果的果肉、果皮與鱗片，以粉紅與綠色搭配，呈現清新的熱帶感。"
+  },
+  "keywords": {
+   "vi": "Bao bì · Lon nước · Thanh long · Nhiệt đới",
+   "en": "Packaging · Can · Dragon fruit · Tropical",
+   "zh": "包裝 · 鋁罐 · 火龍果 · 熱帶"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thương hiệu giả định",
+     "en": "Personal project – fictional brand",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hai phiên bản",
+     "en": "Two versions",
+     "zh": "兩種版本"
+    },
+    "text": {
+     "vi": "Bản thường màu hồng và bản không đường màu xanh đậm.",
+     "en": "Pink for regular, deep green for sugar-free.",
+     "zh": "粉紅色一般款與深綠色無糖款。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/thanhlong/duo.jpg",
+       "r": 1.5
+      }
+     ],
+     [
+      {
+       "src": "images/projects/thanhlong/green-pattern.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/thanhlong/banner.jpg",
+       "r": 2.0
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Mockup",
+     "en": "Mockups",
+     "zh": "實境模擬"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/thanhlong/grey-front.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/thanhlong/grey-tilt.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/thanhlong/grey-lying.jpg",
+       "r": 1.5
+      }
+     ],
+     [
+      {
+       "src": "images/projects/thanhlong/pattern-bg.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/thanhlong/green-shadow.jpg",
+       "r": 1.5
+      }
+     ],
+     [
+      {
+       "src": "images/projects/thanhlong/green-tilt.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/thanhlong/green-lying.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/thanhlong/green-top.jpg",
+       "r": 1.5
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/thanhlong/card.jpg"
+ },
+ {
+  "slug": "chawang",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/logo"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "茶王 Tea King – Logo Design",
+   "en": "茶王 Tea King – Logo Design",
+   "zh": "茶王 Tea King – Logo Design"
+  },
+  "subtitle": {
+   "vi": "Logo cho thương hiệu trà",
+   "en": "Logo for a tea brand",
+   "zh": "茶飲品牌標誌"
+  },
+  "cover": "images/projects/chawang/logo-dark.jpg",
+  "description": {
+   "vi": "茶王 là thương hiệu trà giả định, nổi bật với công nghệ chiết xuất đơn bào, giữ lại catechin, theanine cùng hương thơm và vị ngọt tự nhiên của lá trà. Logo kết hợp bốn hình ảnh: lá trà, búp trà, tế bào đơn và vương miện, dựng trên lưới hình tròn. Bảng màu gồm ba sắc xanh lá trà.",
+   "en": "茶王 (Tea King) is a fictional tea brand known for its single-cell extraction technique, which preserves catechins, theanine and the natural aroma and sweetness of tea leaves. The logo combines four ideas – tea leaves, a tea bud, a single cell and a crown – built on a circular grid. The palette uses three shades of tea-leaf green.",
+   "zh": "茶王是一個虛構的茶飲品牌，以單細胞萃取技術聞名，可釋放兒茶素與茶氨酸，並保留茶葉的天然香氣與甜味。標誌融合茶葉、茶芽、單細胞與王冠四個意象，以圓形網格構成，配色採用三種茶葉綠。"
+  },
+  "keywords": {
+   "vi": "Logo · Trà · Xanh lá · Tối giản",
+   "en": "Logo · Tea · Green · Minimal",
+   "zh": "標誌 · 茶 · 綠色 · 極簡"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thương hiệu giả định",
+     "en": "Personal project – fictional brand",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Logo",
+     "en": "Logo",
+     "zh": "標誌"
+    },
+    "text": {
+     "vi": "Logo đầy đủ, phân tích ý tưởng và biểu tượng.",
+     "en": "Full logo, concept breakdown and symbol.",
+     "zh": "完整標誌、概念解析與圖形標誌。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/chawang/logo-dark.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/chawang/symbol.jpg",
+       "r": 1.079
+      }
+     ],
+     [
+      {
+       "src": "images/projects/chawang/concept.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/chawang/card.jpg"
+ },
+ {
+  "slug": "salvatore",
+  "pinned": false,
+  "year": "2023",
+  "tags": [
+   "graphic/poster"
+  ],
+  "tools": [
+   "ps"
+  ],
+  "title": {
+   "vi": "救星 Salvatore – Perseus & Medusa",
+   "en": "救星 Salvatore – Perseus & Medusa",
+   "zh": "救星 Salvatore – 珀爾修斯與美杜莎"
+  },
+  "subtitle": {
+   "vi": "Poster lấy cảm hứng từ thần thoại Hy Lạp",
+   "en": "Poster inspired by Greek mythology",
+   "zh": "以希臘神話為靈感的海報"
+  },
+  "cover": "images/projects/salvatore/poster-10.jpg",
+  "description": {
+   "vi": "Poster đen trắng lấy cảm hứng từ tượng Perseus cầm đầu Medusa. Mình kết hợp hình tượng điêu khắc với nhật thực, các vòng quỹ đạo và chữ serif cổ điển để kể về người anh hùng – ‘vị cứu tinh’.",
+   "en": "A black-and-white poster inspired by the statue of Perseus holding Medusa's head. I combined the sculpture with a solar eclipse, orbit lines and classic serif type to tell the story of the hero as a saviour.",
+   "zh": "以珀爾修斯手持美杜莎頭顱的雕像為靈感的黑白海報。結合雕塑、日蝕、軌道線條與古典襯線字體，詮釋英雄「救星」的形象。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/salvatore/poster-10.jpg",
+       "r": 0.705
+      },
+      {
+       "src": "images/projects/salvatore/poster-11.jpg",
+       "r": 0.705
+      }
+     ],
+     [
+      {
+       "src": "images/projects/salvatore/poster-13.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/salvatore/poster-24.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/salvatore/card.jpg"
+ },
+ {
+  "slug": "ceramics",
+  "pinned": false,
+  "year": "2024",
+  "tags": [
+   "graphic/poster"
+  ],
+  "tools": [
+   "ps"
+  ],
+  "title": {
+   "vi": "Triển lãm Gốm Việt – Exhibition Poster",
+   "en": "Vietnamese Ceramics – Exhibition Poster",
+   "zh": "越南陶瓷展覽 – 展覽海報"
+  },
+  "subtitle": {
+   "vi": "Poster triển lãm gốm sứ Việt Nam",
+   "en": "Poster for a Vietnamese ceramics exhibition",
+   "zh": "越南陶瓷展覽海報"
+  },
+  "cover": "images/projects/ceramics/poster-28.jpg",
+  "description": {
+   "vi": "Poster cho triển lãm gốm sứ Việt Nam (越南陶瓷展覽) tại bảo tàng. Bình gốm hoa lam là hình ảnh trung tâm, đi cùng tiêu đề chữ Hán dọc, tông xanh lam nhạt và bố cục thông tin rõ ràng.",
+   "en": "A poster for a Vietnamese ceramics exhibition (越南陶瓷展覽) at a museum. A blue-and-white vase is the central image, paired with a vertical Chinese title, soft blue tones and a clear information layout.",
+   "zh": "為博物館「越南陶瓷展覽」設計的海報。以青花瓷瓶為主視覺，搭配直排中文標題、淡藍色調與清楚的資訊排版。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/ceramics/poster-28.jpg",
+       "r": 0.706
+      },
+      {
+       "src": "images/projects/ceramics/poster-12.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/ceramics/poster-9.jpg",
+       "r": 1.365
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/ceramics/card.jpg"
+ },
+ {
+  "slug": "hooked",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/poster",
+   "illus/vector"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "Hooked on Destruction – Poster",
+   "en": "Hooked on Destruction – Poster",
+   "zh": "Hooked on Destruction – 海報"
+  },
+  "subtitle": {
+   "vi": "Poster dự thi TISDC 2025 về rác thải nhựa dưới biển",
+   "en": "TISDC 2025 entry on ocean plastic",
+   "zh": "2025 TISDC 參賽海報：海洋塑膠議題"
+  },
+  "cover": "images/projects/hooked/mockup.jpg",
+  "description": {
+   "vi": "Poster dự thi Taiwan International Student Design Competition 2025 với câu hỏi ‘Did everyone see the fishhook?’. Con bạch tuộc màu cam quấn quanh lưỡi câu, được vẽ vector với các đường cong mềm trên nền xanh biển, nhắc về những tác hại con người gây ra cho đại dương.",
+   "en": "An entry for the Taiwan International Student Design Competition 2025, asking ‘Did everyone see the fishhook?’. An orange octopus wraps around a hook, drawn in flowing vector curves on deep blue, as a reminder of the damage humans do to the ocean.",
+   "zh": "2025 台灣國際學生創意設計大賽參賽作品，提問「Did everyone see the fishhook?」。橘色章魚纏繞魚鉤，以流暢的向量曲線繪於深藍背景上，提醒人類對海洋造成的傷害。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/hooked/mockup.jpg",
+       "r": 1.333
+      }
+     ],
+     [
+      {
+       "src": "images/projects/hooked/poster-6.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/hooked/poster-27.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/hooked/poster-18.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/hooked/poster-8.jpg",
+       "r": 0.999
+      },
+      {
+       "src": "images/projects/hooked/poster-14.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/hooked/poster-15.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/hooked/poster-16.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/hooked/poster-17.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Chứng nhận tham gia",
+     "en": "Certificate of participation",
+     "zh": "參賽證明"
+    },
+    "text": {
+     "vi": "Taiwan International Student Design Competition 2025.",
+     "en": "Taiwan International Student Design Competition 2025.",
+     "zh": "2025 台灣國際學生創意設計大賽。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/hooked/cert.jpg",
+       "r": 0.707
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "badge": {
+   "vi": "Tham gia cuộc thi TISDC 2025",
+   "en": "TISDC 2025 entry",
+   "zh": "2025 TISDC 參賽"
+  },
+  "card": "images/projects/hooked/card.jpg",
+  "badgeType": "join"
+ },
+ {
+  "slug": "yodex",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "graphic/poster"
+  ],
+  "tools": [
+   "ps",
+   "ai"
+  ],
+  "title": {
+   "vi": "YODEX 2026 – Exhibition Poster",
+   "en": "YODEX 2026 – Exhibition Poster",
+   "zh": "YODEX 2026 新一代設計展海報"
+  },
+  "subtitle": {
+   "vi": "Poster Triển lãm Nhà thiết kế trẻ 2026 – chủ đề Fluid Boundaries",
+   "en": "Young Designers' Exhibition 2026 – Fluid Boundaries",
+   "zh": "2026 新一代設計展「流動邊界」海報"
+  },
+  "cover": "images/projects/yodex/poster-21.jpg",
+  "description": {
+   "vi": "Poster cho Triển lãm Nhà thiết kế trẻ lần thứ 45 (新一代設計展) tại Nam Cảng, chủ đề ‘Fluid Boundaries – 流動邊界’. Đoàn tàu, tháp Taipei 101 và các dải màu uốn lượn vượt ra khỏi khung hình thể hiện ranh giới đang tan chảy. Trang có kèm bản phác thảo ý tưởng.",
+   "en": "A poster for the 45th Young Designers' Exhibition (新一代設計展) in Nangang, themed ‘Fluid Boundaries – 流動邊界’. A train, Taipei 101 and flowing ribbons of colour breaking out of the frame express boundaries melting away. Includes concept sketches.",
+   "zh": "第 45 屆新一代設計展（南港展覽館）海報，主題「流動邊界 Fluid Boundaries」。列車、台北 101 與突破框架的彩色流線，表現邊界的消融。附構想草圖。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thiết kế dựa trên sự kiện có thật, không phải poster chính thức của triển lãm",
+     "en": "Personal project – designed around a real event; not the official exhibition poster",
+     "zh": "個人專案——以真實展覽為發想的設計，非官方主視覺"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/yodex/poster-21.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/yodex/poster-19.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/yodex/poster-20.jpg",
+       "r": 0.707
+      }
+     ],
+     [
+      {
+       "src": "images/projects/yodex/poster-25.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/yodex/poster-26.jpg",
+       "r": 0.689
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/yodex/card.jpg"
+ },
+ {
+  "slug": "bobo",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "illus/character"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "BOBO 波波 – Character Design",
+   "en": "BOBO 波波 – Character Design",
+   "zh": "BOBO 波波 – 角色設計"
+  },
+  "subtitle": {
+   "vi": "Ba nhân vật trái cây cho thương hiệu trà sữa",
+   "en": "Three fruit characters for a bubble tea brand",
+   "zh": "手搖飲品牌的三隻水果角色"
+  },
+  "cover": "images/projects/bobo/poster-5.jpg",
+  "description": {
+   "vi": "Ba nhân vật lấy cảm hứng từ trái cây và trân châu cho thương hiệu đồ uống BOBO 波波. Từ phác thảo tay, mình hoàn thiện nhân vật bằng vector và đưa vào poster khuyến mãi ‘活動：三兄弟’.",
+   "en": "Three characters inspired by fruit and tapioca pearls for the drinks brand BOBO 波波. Starting from hand sketches, I finished them in vector and used them in the ‘活動：三兄弟’ promotion poster.",
+   "zh": "為飲料品牌 BOBO 波波設計、以水果與珍珠為靈感的三隻角色。從手繪草圖到向量完稿，並應用於「活動：三兄弟」宣傳海報。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/bobo/character-1.jpg",
+       "r": 0.984
+      },
+      {
+       "src": "images/projects/bobo/character-2.jpg",
+       "r": 0.984
+      },
+      {
+       "src": "images/projects/bobo/character-3.jpg",
+       "r": 0.984
+      }
+     ],
+     [
+      {
+       "src": "images/projects/bobo/poster-5.jpg",
+       "r": 0.787
+      },
+      {
+       "src": "images/projects/bobo/character-4.jpg",
+       "r": 0.75
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/bobo/card.jpg"
+ },
+ {
+  "slug": "macu",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/social",
+   "graphic/poster"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "MACU 麻古 – 520 Promotion",
+   "en": "MACU 麻古 – 520 Promotion",
+   "zh": "麻古茶坊 – 520 告白日宣傳"
+  },
+  "subtitle": {
+   "vi": "Poster khuyến mãi ngày 520",
+   "en": "Promotion poster for 520 day",
+   "zh": "520 告白日促銷海報"
+  },
+  "cover": "images/projects/macu/poster-7.jpg",
+  "description": {
+   "vi": "Poster mạng xã hội cho chương trình ‘mua 1 tặng 1’ ngày 520 (ngày tỏ tình) của MACU 麻古茶坊. Tông hồng, trái tim và dải lụa làm nổi bật hai ly đồ uống.",
+   "en": "A social post for MACU's buy-one-get-one-free offer on 520 (Taiwan's confession day). Pink tones, hearts and ribbons frame the two drinks.",
+   "zh": "麻古茶坊 520 告白日「買一送一」社群海報，以粉紅色調、愛心與緞帶襯托兩杯飲品。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thiết kế dựa trên thương hiệu có thật, không phải dự án chính thức của thương hiệu",
+     "en": "Personal project – designed around a real brand; not an official commission",
+     "zh": "個人專案——以真實品牌為發想的設計，非品牌官方委託"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/macu/poster-7.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/macu/card.jpg"
+ },
+ {
+  "slug": "album",
+  "pinned": false,
+  "year": "2023",
+  "tags": [
+   "graphic/other"
+  ],
+  "tools": [
+   "ps"
+  ],
+  "title": {
+   "vi": "Essence and Ego – Album Cover Series",
+   "en": "Essence and Ego – Album Cover Series",
+   "zh": "本質與本我 – 專輯封面系列"
+  },
+  "subtitle": {
+   "vi": "Sáu bìa đĩa than về bản chất và bản ngã",
+   "en": "Six vinyl covers on essence and ego",
+   "zh": "六張關於本質與本我的黑膠封面"
+  },
+  "cover": "images/projects/album/album-10.jpg",
+  "description": {
+   "vi": "Bộ sáu bìa đĩa than Essence and Ego (本質與本我): Ambitions, Consciousness, Judgement, Cult, Nothing và Humanity. Mỗi bìa có một phong cách riêng, từ báo giấy, retro-futurism đến glitch, nhưng cùng xoay quanh câu hỏi về bản ngã và cách con người sống.",
+   "en": "A series of six vinyl covers, Essence and Ego (本質與本我): Ambitions, Consciousness, Judgement, Cult, Nothing and Humanity. Each has its own style – from newspaper print to retro-futurism and glitch – but all ask questions about the self and how we live.",
+   "zh": "《本質與本我》六張黑膠封面系列：Ambitions、Consciousness、Judgement、Cult、Nothing 與 Humanity。每張風格各異，從報紙版面到復古未來與故障風格，皆探討自我與人生的課題。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/album/album-4.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/album/album-3.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/album/album-20.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/album/album-13.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/album/album-2.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/album/album-1.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/album/album-10.jpg",
+       "r": 1.779
+      },
+      {
+       "src": "images/projects/album/album-11.jpg",
+       "r": 1.667
+      }
+     ],
+     [
+      {
+       "src": "images/projects/album/album-15.jpg",
+       "r": 1.412
+      },
+      {
+       "src": "images/projects/album/album-16.jpg",
+       "r": 1.412
+      },
+      {
+       "src": "images/projects/album/album-21.jpg",
+       "r": 1.412
+      }
+     ],
+     [
+      {
+       "src": "images/projects/album/album-19.jpg",
+       "r": 1.412
+      },
+      {
+       "src": "images/projects/album/album-18.jpg",
+       "r": 1.412
+      },
+      {
+       "src": "images/projects/album/album-17.jpg",
+       "r": 1.412
+      }
+     ],
+     [
+      {
+       "src": "images/projects/album/album-5.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/album/album-6.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/album/album-7.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/album/card.jpg"
+ },
+ {
+  "slug": "trieudang",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "graphic/other"
+  ],
+  "tools": [
+   "ps",
+   "ai",
+   "blender"
+  ],
+  "title": {
+   "vi": "漲潮 Triều Dâng – Book Cover",
+   "en": "漲潮 Triều Dâng – Book Cover",
+   "zh": "《漲潮》書籍封面設計"
+  },
+  "subtitle": {
+   "vi": "Bìa sách tiểu thuyết với mockup 3D",
+   "en": "Novel cover with 3D mockups",
+   "zh": "小說封面與 3D 模擬"
+  },
+  "cover": "images/projects/trieudang/bookcover-17.jpg",
+  "description": {
+   "vi": "Thiết kế bìa trước, gáy và bìa sau cho cuốn tiểu thuyết 漲潮 (Triều Dâng). Tông xanh biển cùng mặt trăng và bọt sóng gợi cảm giác thuỷ triều dâng. Mình dựng mockup cuốn sách bằng Blender để xem bìa ở nhiều góc.",
+   "en": "Front, spine and back cover for the novel 漲潮 (Rising Tide). Ocean blues, a moon and sea foam evoke the incoming tide. I built the book mockup in Blender to view the cover from different angles.",
+   "zh": "小說《漲潮》的封面、書背與封底設計。以海藍色、月亮與浪花表現漲潮意象，並以 Blender 製作書籍模型，從多角度呈現。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/trieudang/bookcover-17.jpg",
+       "r": 0.714
+      },
+      {
+       "src": "images/projects/trieudang/bookcover-8.jpg",
+       "r": 0.143
+      },
+      {
+       "src": "images/projects/trieudang/bookcover-7.jpg",
+       "r": 0.705
+      }
+     ],
+     [
+      {
+       "src": "images/projects/trieudang/bookcover-13.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/trieudang/bookcover-3.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/trieudang/bookcover-18.jpg",
+       "r": 1.5
+      }
+     ],
+     [
+      {
+       "src": "images/projects/trieudang/bookcover-21.jpg",
+       "r": 1.594
+      },
+      {
+       "src": "images/projects/trieudang/bookcover-22.jpg",
+       "r": 1.611
+      }
+     ],
+     [
+      {
+       "src": "images/projects/trieudang/bookcover-23.jpg",
+       "r": 1.616
+      },
+      {
+       "src": "images/projects/trieudang/bookcover-24.jpg",
+       "r": 1.594
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/trieudang/card.jpg"
+ },
+ {
+  "slug": "books",
+  "pinned": false,
+  "year": "2023",
+  "tags": [
+   "graphic/other"
+  ],
+  "tools": [
+   "ps"
+  ],
+  "title": {
+   "vi": "自然棲息地與身體結構 – Science Book Cover",
+   "en": "自然棲息地與身體結構 – Science Book Cover",
+   "zh": "《自然棲息地與身體結構》書籍封面"
+  },
+  "subtitle": {
+   "vi": "Bìa sách sinh học với minh hoạ giải phẫu",
+   "en": "Biology book cover with anatomical drawings",
+   "zh": "生物科普書封面與解剖插圖"
+  },
+  "cover": "images/projects/books/bookcover-15.jpg",
+  "description": {
+   "vi": "Bìa sách 自然棲息地與身體結構 (Môi trường sống tự nhiên và cấu tạo cơ thể) – một cuốn sách sinh học. Mình dùng các hình minh hoạ giải phẫu động vật theo phong cách sổ tay khoa học, đặt trên nền vàng ấm để bìa vừa học thuật vừa gần gũi.",
+   "en": "A cover for 自然棲息地與身體結構 (Natural Habitats and Body Structures), a biology book. I used notebook-style anatomical drawings of animals on a warm yellow background, making it scholarly yet approachable.",
+   "zh": "生物科普書《自然棲息地與身體結構》的封面設計。以科學筆記風格的動物解剖插圖搭配溫暖的黃色背景，兼具學術感與親和力。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Bìa sách",
+     "en": "Book cover",
+     "zh": "書封"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/books/bookcover-4.jpg",
+       "r": 0.732
+      },
+      {
+       "src": "images/projects/books/bookcover-15.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/books/bookcover-2.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/books/bookcover-19.jpg",
+       "r": 1.5
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/books/card.jpg"
+ },
+ {
+  "slug": "duocbaolan",
+  "pinned": false,
+  "year": "2023",
+  "tags": [
+   "graphic/other"
+  ],
+  "tools": [
+   "ps"
+  ],
+  "title": {
+   "vi": "Được bao lần tôi dám sống cho bản thân – Book Cover",
+   "en": "Được bao lần tôi dám sống cho bản thân – Book Cover",
+   "zh": "《Được bao lần tôi dám sống cho bản thân》書封"
+  },
+  "subtitle": {
+   "vi": "Bìa sách văn học tông xanh đêm",
+   "en": "A midnight-blue literary book cover",
+   "zh": "深夜藍色調的文學書封"
+  },
+  "cover": "images/projects/books/bookcover-9.jpg",
+  "description": {
+   "vi": "Bìa cho cuốn sách ‘Được bao lần tôi dám sống cho bản thân’. Tông xanh đêm, những đường đồng mức mờ và khối đen ở giữa gợi về những lớp vỏ bọc con người tự bao lấy mình để che giấu cảm xúc, đúng với câu dẫn trên bìa.",
+   "en": "A cover for the book ‘Được bao lần tôi dám sống cho bản thân’ (How often do I dare to live for myself). Midnight blue, faint contour lines and a black block in the middle evoke the shells we wrap ourselves in to hide our feelings, echoing the cover's lines.",
+   "zh": "書籍《Được bao lần tôi dám sống cho bản thân》（我曾有多少次敢為自己而活）的封面。深夜藍、若隱若現的等高線與中央的黑色方塊，象徵人們為了隱藏情緒而包覆自己的外殼，呼應封面上的文字。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Bìa sách",
+     "en": "Book cover",
+     "zh": "書封"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/books/bookcover-9.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/books/bookcover-10.jpg",
+       "r": 1.333
+      }
+     ],
+     [
+      {
+       "src": "images/projects/books/bookcover-11.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/books/bookcover-12.jpg",
+       "r": 1.333
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/duocbaolan/card.jpg"
+ },
+ {
+  "slug": "iris",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/infographic",
+   "illus/digital"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "鳶尾花 Iris – Infographic & Illustration",
+   "en": "鳶尾花 Iris – Infographic & Illustration",
+   "zh": "鳶尾花 – 資訊圖表與插畫"
+  },
+  "subtitle": {
+   "vi": "Infographic và minh hoạ thực vật về hoa diên vĩ",
+   "en": "Infographic and botanical illustrations of the iris",
+   "zh": "鳶尾花資訊圖表與植物插畫"
+  },
+  "cover": "images/projects/iris/caya-2.jpg",
+  "description": {
+   "vi": "Infographic về hoa diên vĩ (鳶尾花): cấu tạo, phân bố địa lý, phân loại theo vùng và ứng dụng trong văn hoá. Mình vẽ chi tiết từng loài hoa, lá và củ theo phong cách minh hoạ thực vật, kèm các bước đơn giản hoá hình hoa.",
+   "en": "An infographic on the iris (鳶尾花): its structure, global distribution, regional varieties and cultural uses. I drew each species, leaf and rhizome in a botanical style, along with steps simplifying the flower into icons.",
+   "zh": "鳶尾花資訊圖表：結構與特徵、地理分佈、區域分類與文化應用。以植物插畫風格細繪各品種的花、葉與根莖，並附花形簡化過程。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/iris/caya-2.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/iris/caya-8.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/iris/caya-9.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/iris/caya-7.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/iris/caya-10.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/iris/caya-3.jpg",
+       "r": 1.073
+      }
+     ],
+     [
+      {
+       "src": "images/projects/iris/caya-11.jpg",
+       "r": 1.283
+      },
+      {
+       "src": "images/projects/iris/caya-1.jpg",
+       "r": 1.415
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/iris/card.jpg"
+ },
+ {
+  "slug": "glidex",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "case/branding",
+   "graphic/logo"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "Glidex – Logistics Brand Identity",
+   "en": "Glidex – Logistics Brand Identity",
+   "zh": "Glidex – 物流品牌識別"
+  },
+  "subtitle": {
+   "vi": "Logo và nhận diện cho thương hiệu logistics",
+   "en": "Logo and identity for a logistics brand",
+   "zh": "物流品牌的標誌與識別"
+  },
+  "cover": "images/projects/glidex/glidex-4.jpg",
+  "description": {
+   "vi": "Glidex là thương hiệu logistics giả định, với tinh thần vận chuyển nhanh, chính xác và liền mạch. Logo chữ G được ghép từ bốn ý: con đường, container hàng hoá, hệ thống kết nối và tốc độ. Màu cam trên nền đen tạo cảm giác mạnh mẽ, hiện đại.",
+   "en": "Glidex is a fictional logistics brand built on speed, precision and seamless flow. The G mark combines four ideas: the road, a cargo container, a connected system and speed. Orange on black gives it a bold, modern feel.",
+   "zh": "Glidex 是一個虛構的物流品牌，強調快速、精準與順暢。G 字標誌融合道路方向、貨櫃、連結系統與速度四個意象，以橘色搭配黑色呈現強烈而現代的風格。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/glidex/glidex-5.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/glidex/glidex-6.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/glidex/glidex-8.jpg",
+       "r": 0.992
+      },
+      {
+       "src": "images/projects/glidex/glidex-7.jpg",
+       "r": 1.483
+      },
+      {
+       "src": "images/projects/glidex/glidex-9.jpg",
+       "r": 1.483
+      }
+     ],
+     [
+      {
+       "src": "images/projects/glidex/glidex-10.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/glidex/glidex-2.jpg",
+       "r": 1.0
+      }
+     ],
+     [
+      {
+       "src": "images/projects/glidex/glidex-11.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/glidex/glidex-4.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/glidex/glidex-3.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/glidex/card.jpg"
+ },
+ {
+  "slug": "dmd",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/logo"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "DMD – Department Logo",
+   "en": "DMD – Department Logo",
+   "zh": "數位媒體設計學系 – 系標設計"
+  },
+  "subtitle": {
+   "vi": "Logo cho Khoa Thiết kế Truyền thông Số, Đại học Đại Đồng",
+   "en": "Logo for Tatung University's Digital Media Design department",
+   "zh": "大同大學數位媒體設計學系標誌"
+  },
+  "cover": "images/projects/dmd/dmdlogo-8.jpg",
+  "description": {
+   "vi": "Logo cho Khoa Thiết kế Truyền thông Số (數位媒體設計學系) của Đại học Đại Đồng. Ý tưởng ghép chữ DMD với các biểu tượng của ngành: màn hình, máy ảnh, bóng đèn sáng tạo và kết nối công nghệ. Màu chủ đạo là xanh lam đậm, thể hiện công nghệ, chuyên nghiệp và sáng tạo.",
+   "en": "A logo for Tatung University's Department of Digital Media Design (數位媒體設計學系). It merges the letters DMD with symbols of the field – screens, a camera, a lightbulb for ideas and tech connections. Deep blue conveys technology, professionalism and creativity.",
+   "zh": "大同大學數位媒體設計學系系標。將 DMD 字母與數位媒體的象徵圖像結合，如螢幕、相機、代表創意的燈泡與科技連結，主色為深藍色，代表科技、專業、信譽與創意。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Giải thưởng",
+     "en": "Award",
+     "zh": "獲獎"
+    },
+    "v": {
+     "vi": "Giải Nhì – Cuộc thi thiết kế LOGO Khoa Thiết kế Truyền thông Số, Đại học Đại Đồng (2025)",
+     "en": "2nd Place – Digital Media Design Department LOGO Design Competition, Tatung University (2025)",
+     "zh": "大同大學「數位媒體設計學系」LOGO 設計競賽 第二名（2025）"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Logo & ứng dụng",
+     "en": "Logo & applications",
+     "zh": "標誌與應用"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/dmd/dmdlogo-8.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/dmd/dmdlogo-1.jpg",
+       "r": 1.333
+      }
+     ],
+     [
+      {
+       "src": "images/projects/dmd/dmdlogo-6.jpg",
+       "r": 1.502
+      },
+      {
+       "src": "images/projects/dmd/dmdlogo-3.jpg",
+       "r": 1.5
+      }
+     ],
+     [
+      {
+       "src": "images/projects/dmd/dmdlogo-5.jpg",
+       "r": 1.5
+      },
+      {
+       "src": "images/projects/dmd/dmdlogo-2.jpg",
+       "r": 1.333
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Giấy khen",
+     "en": "Certificate",
+     "zh": "獎狀"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/dmd/cert.jpg",
+       "r": 0.69
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "badge": {
+   "vi": "Giải Nhì – Cuộc thi Logo Khoa",
+   "en": "2nd Place – Department Logo Competition",
+   "zh": "系標設計競賽 第二名"
+  },
+  "card": "images/projects/dmd/card.jpg"
+ },
+ {
+  "slug": "opera",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/other"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "歌劇魅影 Phantom of the Opera – Ticket Redesign",
+   "en": "Phantom of the Opera – Ticket Redesign",
+   "zh": "歌劇魅影 – 票券再設計"
+  },
+  "subtitle": {
+   "vi": "Thiết kế lại vé giấy và vé điện tử cho nhạc kịch",
+   "en": "Paper and e-ticket redesign for a musical",
+   "zh": "音樂劇紙本票與電子票再設計"
+  },
+  "cover": "images/projects/opera/ticket-4.jpg",
+  "description": {
+   "vi": "Thiết kế lại vé xem nhạc kịch 歌劇魅影 (Bóng ma trong nhà hát). Mình bắt đầu từ persona và user journey của người đi xem, rồi làm vé giấy có sơ đồ chỗ ngồi, bao vé và vé điện tử trên điện thoại. Tông đỏ đô và vàng gợi không khí nhà hát cổ điển.",
+   "en": "A ticket redesign for the musical The Phantom of the Opera. Starting from a theatregoer persona and user journey, I designed a paper ticket with a seating map, a ticket sleeve and a mobile e-ticket. Burgundy and gold evoke a classic opera house.",
+   "zh": "音樂劇《歌劇魅影》票券再設計。從觀眾的人物誌與使用者旅程出發，設計附座位圖的紙本票、票夾與手機電子票，以酒紅與金色營造古典劇院氛圍。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/opera/ticket-1.jpg",
+       "r": 0.706
+      },
+      {
+       "src": "images/projects/opera/ticket-2.jpg",
+       "r": 0.706
+      }
+     ],
+     [
+      {
+       "src": "images/projects/opera/ticket-3.jpg",
+       "r": 2.564
+      }
+     ],
+     [
+      {
+       "src": "images/projects/opera/ticket-4.jpg",
+       "r": 2.564
+      },
+      {
+       "src": "images/projects/opera/ticket-6.jpg",
+       "r": 2.564
+      }
+     ],
+     [
+      {
+       "src": "images/projects/opera/ticket-5.jpg",
+       "r": 1.415
+      },
+      {
+       "src": "images/projects/opera/ticket-7.jpg",
+       "r": 0.816
+      },
+      {
+       "src": "images/projects/opera/ticket-8.jpg",
+       "r": 0.816
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/opera/card.jpg"
+ },
+ {
+  "slug": "firsip",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "graphic/packaging"
+  ],
+  "tools": [
+   "ai",
+   "ps"
+  ],
+  "title": {
+   "vi": "FIRSIP – Juice Carton Packaging",
+   "en": "FIRSIP – Juice Carton Packaging",
+   "zh": "FIRSIP – 新鮮屋包裝設計"
+  },
+  "subtitle": {
+   "vi": "Bao bì hộp giấy cho ba vị nước trái cây",
+   "en": "Carton packaging for three juice flavours",
+   "zh": "三種口味果汁的新鮮屋包裝"
+  },
+  "cover": "images/projects/firsip/hoptra-2.jpg",
+  "description": {
+   "vi": "Bao bì hộp giấy (新鮮屋) cho thương hiệu nước trái cây giả định FIRSIP với ba vị, trong đó có trà chanh hoa đậu biếc (蝶豆花檸檬茶). Mỗi vị có một màu riêng, hình minh hoạ trái cây tươi và bố cục thông tin đồng bộ trên các mặt hộp.",
+   "en": "Carton packaging (新鮮屋) for FIRSIP, a fictional juice brand, in three flavours including butterfly pea lemon tea (蝶豆花檸檬茶). Each flavour has its own colour, fresh fruit illustrations and a consistent information layout across the panels.",
+   "zh": "為虛構果汁品牌 FIRSIP 設計的三款新鮮屋包裝，包含蝶豆花檸檬茶等口味。每種口味有專屬配色與新鮮水果插圖，各面資訊排版統一。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/firsip/hoptra-2.jpg",
+       "r": 1.414
+      }
+     ],
+     [
+      {
+       "src": "images/projects/firsip/hoptra-4.jpg",
+       "r": 1.414
+      },
+      {
+       "src": "images/projects/firsip/hoptra-6.jpg",
+       "r": 1.414
+      }
+     ],
+     [
+      {
+       "src": "images/projects/firsip/hoptra-1.jpg",
+       "r": 1.414
+      },
+      {
+       "src": "images/projects/firsip/hoptra-3.jpg",
+       "r": 1.414
+      },
+      {
+       "src": "images/projects/firsip/hoptra-5.jpg",
+       "r": 1.414
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/firsip/card.jpg"
+ },
+ {
+  "slug": "qimo",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "graphic/photo"
+  ],
+  "tools": [
+   "ps",
+   "camera"
+  ],
+  "title": {
+   "vi": "多蜜柑橘 – Product Photography",
+   "en": "多蜜柑橘 – Product Photography",
+   "zh": "多蜜柑橘 – 商品攝影"
+  },
+  "subtitle": {
+   "vi": "Chụp ảnh sản phẩm quýt đóng hộp",
+   "en": "Product shoot for canned mandarins",
+   "zh": "橘子罐頭商品攝影"
+  },
+  "cover": "images/projects/qimo/camera-5.jpg",
+  "description": {
+   "vi": "Buổi chụp ảnh sản phẩm cho hộp quýt 多蜜柑橘 trong studio. Mình tự dựng bối cảnh với quýt tươi, cành lá và khối gỗ, set đèn, chụp rồi hậu kỳ thành ảnh quảng cáo với nền trời xanh.",
+   "en": "A studio product shoot for 多蜜柑橘 canned mandarins. I set up the scene with fresh mandarins, leafy branches and a wooden block, arranged the lighting, shot it and retouched the final ad with a blue-sky background.",
+   "zh": "多蜜柑橘罐頭的棚內商品攝影。自行以新鮮橘子、枝葉與木塊佈景、架設燈光拍攝，並後製成藍天背景的廣告圖。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/qimo/camera-5.jpg",
+       "r": 1.418
+      },
+      {
+       "src": "images/projects/qimo/camera-6.jpg",
+       "r": 1.332
+      }
+     ],
+     [
+      {
+       "src": "images/projects/qimo/camera-1.jpg",
+       "r": 1.332
+      },
+      {
+       "src": "images/projects/qimo/camera-3.jpg",
+       "r": 1.332
+      }
+     ],
+     [
+      {
+       "src": "images/projects/qimo/camera-9.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/qimo/camera-10.jpg",
+       "r": 1.333
+      }
+     ],
+     [
+      {
+       "src": "images/projects/qimo/camera-7.jpg",
+       "r": 1.333
+      },
+      {
+       "src": "images/projects/qimo/camera-8.jpg",
+       "r": 1.333
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/qimo/card.jpg"
+ },
+ {
+  "slug": "ev42",
+  "pinned": false,
+  "year": "2024",
+  "tags": [
+   "case/uiux"
+  ],
+  "tools": [
+   "ps",
+   "ai",
+   "ae"
+  ],
+  "title": {
+   "vi": "TISD·O EV V42 – Car Dashboard UI",
+   "en": "TISD·O EV V42 – Car Dashboard UI",
+   "zh": "TISD·O EV V42 – 車用儀表板介面"
+  },
+  "subtitle": {
+   "vi": "SmartDrive – giao diện bảng điều khiển xe điện",
+   "en": "SmartDrive – an electric car dashboard UI",
+   "zh": "SmartDrive——電動車儀表板介面"
+  },
+  "cover": "images/projects/ev42/motion-poster.jpg",
+  "description": {
+   "vi": "TISD·O EV V42 SmartDrive là giao diện bảng điều khiển cho một mẫu xe điện giả định, với khẩu hiệu ‘Touch the future – Beyond limits, leading the future’. Lấy cảm hứng từ khoa học viễn tưởng, giao diện 3D như mở rộng ra vũ trụ bao la. ‘Smart’ thể hiện sự kết hợp giữa trí tuệ và công nghệ tiên tiến.\n\nMàn hình xanh sáng điểm nhấn vàng mang lại cảm giác hiện đại, thân thiện và đổi mới; màu xanh tượng trưng cho trí tuệ, sự an toàn và công nghệ cao. Trợ lý giọng nói ‘Hey Tido!’, bộ icon, logo, bảng màu và video chuyển động làm bằng After Effects hoàn thiện trải nghiệm.",
+   "en": "TISD·O EV V42 SmartDrive is a dashboard interface for a fictional electric car, with the tagline ‘Touch the future – Beyond limits, leading the future’. Inspired by futuristic science, the 3D interface seems to extend into the vast universe; ‘Smart’ embodies the fusion of intelligence and advanced technology.\n\nThe vibrant blue screen with gold accents feels modern, friendly and innovative; blue stands for wisdom, safety and high-tech sophistication. A ‘Hey Tido!’ voice assistant, icon set, logo, colour palette and an After Effects motion video complete the experience.",
+   "zh": "TISD·O EV V42 SmartDrive 是為虛構電動車設計的儀表板介面，標語為「Touch the future – Beyond limits, leading the future」。以未來科技為靈感，3D 介面彷彿延伸至浩瀚宇宙；「Smart」代表智慧與先進科技的融合。\n\n亮藍色螢幕搭配金色點綴，帶來現代、友善與創新的感受；藍色象徵智慧、安全與高科技。語音助理「Hey Tido!」、圖示、標誌、配色與 After Effects 動態影片完整呈現整體體驗。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Video chuyển động",
+     "en": "Motion video",
+     "zh": "動態影片"
+    },
+    "text": {
+     "vi": "Video giới thiệu giao diện làm bằng After Effects.",
+     "en": "Interface motion video made in After Effects.",
+     "zh": "以 After Effects 製作的介面動態影片。"
+    },
+    "rows": [
+     [
+      {
+       "video": "images/projects/ev42/motion.mp4",
+       "poster": "images/projects/ev42/motion-poster.jpg",
+       "r": 1.778
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Giao diện",
+     "en": "Interface",
+     "zh": "介面"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/ev42/dash-a.jpg",
+       "r": 1.416
+      }
+     ],
+     [
+      {
+       "src": "images/projects/ev42/dash-3d.jpg",
+       "r": 1.416
+      },
+      {
+       "src": "images/projects/ev42/dash-b.jpg",
+       "r": 1.416
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Logo, icon & màu sắc",
+     "en": "Logo, icons & colours",
+     "zh": "標誌、圖示與色彩"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/ev42/title-2.jpg",
+       "r": 1.777
+      },
+      {
+       "src": "images/projects/ev42/title-ai.jpg",
+       "r": 2.857
+      }
+     ],
+     [
+      {
+       "src": "images/projects/ev42/icons.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/ev42/sphere.jpg",
+       "r": 1.571
+      },
+      {
+       "src": "images/projects/ev42/colors.jpg",
+       "r": 1.571
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Bảng trình bày",
+     "en": "Presentation board",
+     "zh": "作品展示板"
+    },
+    "text": {
+     "vi": "Bản tiếng Anh và bản tiếng Trung. Bấm vào ảnh để xem toàn màn hình.",
+     "en": "English and Chinese versions. Click an image to view it full screen.",
+     "zh": "英文版與中文版，點擊圖片可全螢幕檢視。"
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/ev42/board-en.jpg",
+       "r": 0.706,
+       "full": "images/projects/ev42/board-en-full.jpg"
+      },
+      {
+       "src": "images/projects/ev42/board-zh.jpg",
+       "r": 0.706,
+       "full": "images/projects/ev42/board-zh-full.jpg"
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "links": [
+   {
+    "kind": "behance",
+    "url": "https://www.behance.net/gallery/214811791/TISDOO-EV-V42-SMARTDRIVE-NGOC-NHAN-()",
+    "label": {
+     "vi": "Xem dự án trên Behance",
+     "en": "View on Behance",
+     "zh": "在 Behance 上查看"
+    }
+   }
+  ],
+  "card": "images/projects/ev42/card-v2.jpg"
+ },
+ {
+  "slug": "quartz",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/infographic"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "玫瑰石英 Rose Quartz – Infographic",
+   "en": "玫瑰石英 Rose Quartz – Infographic",
+   "zh": "玫瑰石英 – 資訊圖表"
+  },
+  "subtitle": {
+   "vi": "Infographic về đá thạch anh hồng",
+   "en": "Infographic on rose quartz",
+   "zh": "玫瑰石英資訊圖表"
+  },
+  "cover": "images/projects/infographics/infographic-1.jpg",
+  "description": {
+   "vi": "Infographic về đá thạch anh hồng (玫瑰石英): cấu trúc tinh thể, nguồn gốc và các biểu đồ đặc tính, trình bày trên nền tối với tông hồng nổi bật.",
+   "en": "An infographic on rose quartz (玫瑰石英): its crystal structure, origin and property charts, laid out on a dark background with vivid pink accents.",
+   "zh": "玫瑰石英資訊圖表：介紹晶體結構、產地與特性圖表，以深色背景搭配鮮明的粉紅色調呈現。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Infographic",
+     "en": "Infographic",
+     "zh": "資訊圖表"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/infographics/infographic-1.jpg",
+       "r": 0.707
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/quartz/card.jpg"
+ },
+ {
+  "slug": "craftbeer",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "graphic/infographic"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "精釀啤酒製作過程 – Craft Beer Infographic",
+   "en": "Craft Beer Brewing – Infographic",
+   "zh": "精釀啤酒製作過程 – 資訊圖表"
+  },
+  "subtitle": {
+   "vi": "Quy trình làm bia thủ công của FURBREW",
+   "en": "FURBREW's craft beer brewing process",
+   "zh": "FURBREW 精釀啤酒製程"
+  },
+  "cover": "images/projects/infographics/infographic-2.jpg",
+  "description": {
+   "vi": "Infographic về quy trình làm bia thủ công (精釀啤酒製作過程) của thương hiệu FURBREW – bia thủ công nấu tại Hà Nội. Các bước từ chuẩn bị nguyên liệu đến đóng chai được minh hoạ isometric như một nhà máy nhỏ.",
+   "en": "An infographic on the craft beer brewing process (精釀啤酒製作過程) for FURBREW, a craft beer brewed in Hanoi. Each step, from preparing ingredients to bottling, is illustrated isometrically like a small brewery.",
+   "zh": "為河內精釀啤酒品牌 FURBREW 製作的「精釀啤酒製作過程」資訊圖表，以等角插畫將從原料準備到裝瓶的每個步驟呈現為一座小型酒廠。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân – thiết kế dựa trên thương hiệu có thật, không phải dự án chính thức của thương hiệu",
+     "en": "Personal project – designed around a real brand; not an official commission",
+     "zh": "個人專案——以真實品牌為發想的設計，非品牌官方委託"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Infographic",
+     "en": "Infographic",
+     "zh": "資訊圖表"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/infographics/infographic-2.jpg",
+       "r": 0.707
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/craftbeer/card.jpg"
+ },
+ {
+  "slug": "iphone",
+  "pinned": false,
+  "year": "2024",
+  "tags": [
+   "illus/vector"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "iPhone – Vector Illustration",
+   "en": "iPhone – Vector Illustration",
+   "zh": "iPhone – 向量插畫"
+  },
+  "subtitle": {
+   "vi": "Minh hoạ vector sản phẩm",
+   "en": "Product vector illustration",
+   "zh": "產品向量插畫"
+  },
+  "cover": "images/projects/devices/minhhoa-4.jpg",
+  "description": {
+   "vi": "Bài luyện vẽ vector chiếc iPhone, tập trung vào hình khối, chuyển sắc kim loại và phản chiếu để hình vẽ gần với sản phẩm thật.\n\nLưu ý: đây chỉ là bài luyện minh hoạ sản phẩm, không nhằm mục đích thương mại. Thương hiệu và sản phẩm thuộc về chủ sở hữu.",
+   "en": "A vector illustration exercise of an iPhone, focusing on form, metallic gradients and reflections to bring it close to the real product.\n\nNote: this is an illustration exercise only, not for commercial use. All brands and products belong to their respective owners.",
+   "zh": "iPhone 向量插畫練習，著重形體、金屬漸層與反光，使插畫貼近實物。\n\n註：本作品僅為產品插畫練習，不作任何商業用途，品牌與產品版權皆屬原公司所有。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Minh hoạ",
+     "en": "Illustration",
+     "zh": "插畫"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/devices/minhhoa-4.jpg",
+       "r": 1.416
+      },
+      {
+       "src": "images/projects/devices/minhhoa-1.jpg",
+       "r": 1.416
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": false,
+  "card": "images/projects/iphone/card.jpg"
+ },
+ {
+  "slug": "nintendo",
+  "pinned": false,
+  "year": "2024",
+  "tags": [
+   "illus/vector"
+  ],
+  "tools": [
+   "ai"
+  ],
+  "title": {
+   "vi": "Nintendo Switch – Vector Illustration",
+   "en": "Nintendo Switch – Vector Illustration",
+   "zh": "Nintendo Switch – 向量插畫"
+  },
+  "subtitle": {
+   "vi": "Minh hoạ vector sản phẩm",
+   "en": "Product vector illustration",
+   "zh": "產品向量插畫"
+  },
+  "cover": "images/projects/devices/minhhoa-3.jpg",
+  "description": {
+   "vi": "Bài luyện vẽ vector máy chơi game Nintendo Switch với hai tay cầm Joy-Con, chú trọng màu sắc, độ bóng và chi tiết nút bấm.\n\nLưu ý: đây chỉ là bài luyện minh hoạ sản phẩm, không nhằm mục đích thương mại. Thương hiệu và sản phẩm thuộc về chủ sở hữu.",
+   "en": "A vector illustration exercise of a Nintendo Switch with its Joy-Con controllers, focusing on colour, gloss and button details.\n\nNote: this is an illustration exercise only, not for commercial use. All brands and products belong to their respective owners.",
+   "zh": "Nintendo Switch 與 Joy-Con 手把的向量插畫練習，著重色彩、光澤與按鍵細節。\n\n註：本作品僅為產品插畫練習，不作任何商業用途，品牌與產品版權皆屬原公司所有。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Minh hoạ",
+     "en": "Illustration",
+     "zh": "插畫"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/devices/minhhoa-3.jpg",
+       "r": 2.116
+      }
+     ],
+     [
+      {
+       "src": "images/projects/devices/minhhoa-2.jpg",
+       "r": 2.116
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": false,
+  "card": "images/projects/nintendo/card.jpg"
+ },
+ {
+  "slug": "storyboard",
+  "pinned": false,
+  "year": "2025",
+  "tags": [
+   "illus/digital"
+  ],
+  "tools": [
+   "ps",
+   "hand"
+  ],
+  "title": {
+   "vi": "Mẹ Ma Mẹ Lẫn 鬼媽糊媽 – Storyboard",
+   "en": "Mẹ Ma Mẹ Lẫn 鬼媽糊媽 – Storyboard",
+   "zh": "鬼媽糊媽 – 分鏡腳本"
+  },
+  "subtitle": {
+   "vi": "Storyboard phim ngắn",
+   "en": "Short film storyboard",
+   "zh": "短片分鏡腳本"
+  },
+  "cover": "images/projects/storyboard/storyboard-1.jpg",
+  "description": {
+   "vi": "Storyboard cho phim ngắn Mẹ Ma Mẹ Lẫn (鬼媽糊媽), mở đầu bằng cảnh ‘con cú mèo trong đêm mưa’. Các khung hình được vẽ chì, ghi chú góc máy và chuyển động cho từng cảnh.",
+   "en": "A storyboard for the short film Mẹ Ma Mẹ Lẫn (鬼媽糊媽), opening with ‘an owl on a rainy night’. Frames are drawn in pencil with notes on camera angles and movement for each shot.",
+   "zh": "短片《鬼媽糊媽》的分鏡腳本，以「雨夜貓頭鷹」開場。以鉛筆繪製各鏡頭，並標註運鏡與動作。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/storyboard/storyboard-4.jpg",
+       "r": 1.6
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Xem từng phân cảnh",
+     "en": "Shot by shot",
+     "zh": "逐格分鏡"
+    },
+    "text": {
+     "vi": "48 phân cảnh theo đúng thứ tự trong kịch bản. Lướt ngang, bấm mũi tên hoặc chọn hình nhỏ bên dưới để chuyển cảnh.",
+     "en": "All 48 shots in script order. Swipe, use the arrows or pick a thumbnail below to move between shots.",
+     "zh": "依腳本順序呈現全部 48 格分鏡。可左右滑動、點擊箭頭，或點選下方縮圖切換。"
+    },
+    "slides": {
+     "items": [
+      "images/projects/storyboard/sc/p01.jpg",
+      "images/projects/storyboard/sc/p02.jpg",
+      "images/projects/storyboard/sc/p03.jpg",
+      "images/projects/storyboard/sc/p04.jpg",
+      "images/projects/storyboard/sc/p05.jpg",
+      "images/projects/storyboard/sc/p06.jpg",
+      "images/projects/storyboard/sc/p07.jpg",
+      "images/projects/storyboard/sc/p08.jpg",
+      "images/projects/storyboard/sc/p09.jpg",
+      "images/projects/storyboard/sc/p10.jpg",
+      "images/projects/storyboard/sc/p11.jpg",
+      "images/projects/storyboard/sc/p12.jpg",
+      "images/projects/storyboard/sc/p13.jpg",
+      "images/projects/storyboard/sc/p14.jpg",
+      "images/projects/storyboard/sc/p15.jpg",
+      "images/projects/storyboard/sc/p16.jpg",
+      "images/projects/storyboard/sc/p17.jpg",
+      "images/projects/storyboard/sc/p18.jpg",
+      "images/projects/storyboard/sc/p19.jpg",
+      "images/projects/storyboard/sc/p20.jpg",
+      "images/projects/storyboard/sc/p21.jpg",
+      "images/projects/storyboard/sc/p22.jpg",
+      "images/projects/storyboard/sc/p23.jpg",
+      "images/projects/storyboard/sc/p24.jpg",
+      "images/projects/storyboard/sc/p25.jpg",
+      "images/projects/storyboard/sc/p26.jpg",
+      "images/projects/storyboard/sc/p27.jpg",
+      "images/projects/storyboard/sc/p28.jpg",
+      "images/projects/storyboard/sc/p29.jpg",
+      "images/projects/storyboard/sc/p30.jpg",
+      "images/projects/storyboard/sc/p31.jpg",
+      "images/projects/storyboard/sc/p32.jpg",
+      "images/projects/storyboard/sc/p33.jpg",
+      "images/projects/storyboard/sc/p34.jpg",
+      "images/projects/storyboard/sc/p35.jpg",
+      "images/projects/storyboard/sc/p36.jpg",
+      "images/projects/storyboard/sc/p37.jpg",
+      "images/projects/storyboard/sc/p38.jpg",
+      "images/projects/storyboard/sc/p39.jpg",
+      "images/projects/storyboard/sc/p40.jpg",
+      "images/projects/storyboard/sc/p41.jpg",
+      "images/projects/storyboard/sc/p42.jpg",
+      "images/projects/storyboard/sc/p43.jpg",
+      "images/projects/storyboard/sc/p44.jpg",
+      "images/projects/storyboard/sc/p45.jpg",
+      "images/projects/storyboard/sc/p46.jpg",
+      "images/projects/storyboard/sc/p47.jpg",
+      "images/projects/storyboard/sc/p48.jpg"
+     ],
+     "r": 1.4795918367346939
+    }
+   },
+   {
+    "title": {
+     "vi": "Bản vẽ đầy đủ",
+     "en": "Full storyboard sheets",
+     "zh": "完整分鏡表"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/storyboard/storyboard-1.jpg",
+       "r": 1.413
+      }
+     ],
+     [
+      {
+       "src": "images/projects/storyboard/storyboard-2.jpg",
+       "r": 1.413
+      }
+     ],
+     [
+      {
+       "src": "images/projects/storyboard/storyboard-3.jpg",
+       "r": 1.413
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "wide": true,
+  "card": "images/projects/storyboard/card.jpg"
+ },
+ {
+  "slug": "ben10",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "3d/modeling"
+  ],
+  "tools": [
+   "blender"
+  ],
+  "title": {
+   "vi": "Omnitrix – 3D Product Modeling",
+   "en": "Omnitrix – 3D Product Modeling",
+   "zh": "Omnitrix – 3D 產品建模"
+  },
+  "subtitle": {
+   "vi": "Bài luyện dựng 3D đồng hồ Omnitrix (Ben 10)",
+   "en": "3D modelling practice of the Omnitrix watch (Ben 10)",
+   "zh": "Omnitrix 手錶 3D 建模練習"
+  },
+  "cover": "images/projects/ben10/ben10-1.jpg",
+  "description": {
+   "vi": "Bài luyện dựng mô hình và render sản phẩm 3D: chiếc đồng hồ Omnitrix trong phim hoạt hình Ben 10 (fan art). Mình tập trung vào chất liệu nhựa, kim loại và ánh sáng phát quang màu xanh.",
+   "en": "A 3D modelling and rendering exercise (fan art): the Omnitrix watch from the Ben 10 cartoon. I focused on plastic and metal materials and the glowing green light.",
+   "zh": "3D 建模與渲染練習（同人作品）：卡通《Ben 10》中的 Omnitrix 手錶，著重塑膠與金屬材質及綠色發光效果。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Bối cảnh",
+     "en": "Context",
+     "zh": "背景"
+    },
+    "v": {
+     "vi": "Dự án cá nhân",
+     "en": "Personal project",
+     "zh": "個人專案"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/ben10/ben10-1.jpg",
+       "r": 1.0
+      },
+      {
+       "src": "images/projects/ben10/ben10-2.jpg",
+       "r": 1.0
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "card": "images/projects/ben10/card.jpg"
+ },
+ {
+  "slug": "yonho",
+  "pinned": false,
+  "year": "2026",
+  "tags": [
+   "illus/character",
+   "graphic/poster"
+  ],
+  "tools": [
+   "ai",
+   "procreate"
+  ],
+  "title": {
+   "vi": "永和豆漿 Yonho – Character & Poster",
+   "en": "Yonho Soy Milk – Character & Poster",
+   "zh": "永和豆漿 – 角色與海報"
+  },
+  "subtitle": {
+   "vi": "Nhân vật gia đình và poster cho thương hiệu sữa đậu nành",
+   "en": "Family characters and posters for a soy milk brand",
+   "zh": "豆漿品牌的家庭角色與海報"
+  },
+  "cover": "images/projects/yonho/poster-22.jpg",
+  "description": {
+   "vi": "Bộ nhân vật gia đình cho thương hiệu sữa đậu nành 永和豆漿, gồm ông, bố, mẹ và hai bạn nhỏ. Mình dùng các nhân vật này cho poster kể chuyện gia đình (家庭關係與故事) và poster giới thiệu IP, bao bì, sản phẩm.",
+   "en": "A family of characters for the soy milk brand 永和豆漿 – grandpa, dad, mum and two kids. I used them in a family-story poster (家庭關係與故事) and a poster presenting the IP, packaging and products.",
+   "zh": "為永和豆漿設計的一家人角色，包含爺爺、爸爸、媽媽與兩個孩子，並應用於「家庭關係與故事」海報及 IP、包裝與產品介紹海報。"
+  },
+  "facts": [
+   {
+    "k": {
+     "vi": "Giải thưởng",
+     "en": "Award",
+     "zh": "獲獎"
+    },
+    "v": {
+     "vi": "Giải Ưu tú – hạng mục Thiết kế hình tượng IP Vĩnh Hoà (永和豆漿IP形象設計獎), Times Young Creative Awards 2026",
+     "en": "Merit Award – Yonho Soy Milk IP Character Design category, 2026 Times Young Creative Awards",
+     "zh": "2026 時報金犢獎 永和豆漿IP形象設計獎 優秀獎"
+    }
+   },
+   {
+    "k": {
+     "vi": "Tên tác phẩm",
+     "en": "Title",
+     "zh": "作品名稱"
+    },
+    "v": {
+     "vi": "豆趣時光：Ngày thường ấm áp của gia đình Vĩnh Hoà",
+     "en": "豆趣時光: The warm everyday life of the Yonho family",
+     "zh": "豆趣時光：永和一家的暖心日常"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "vi": "Hình ảnh",
+     "en": "Gallery",
+     "zh": "作品圖"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/yonho/poster-22.jpg",
+       "r": 0.707
+      },
+      {
+       "src": "images/projects/yonho/poster-23.jpg",
+       "r": 0.707
+      }
+     ]
+    ]
+   },
+   {
+    "title": {
+     "vi": "Giấy chứng nhận",
+     "en": "Certificate",
+     "zh": "獎狀"
+    },
+    "text": {
+     "vi": "",
+     "en": "",
+     "zh": ""
+    },
+    "rows": [
+     [
+      {
+       "src": "images/projects/yonho/cert.jpg",
+       "r": 0.717
+      }
+     ]
+    ]
+   }
+  ],
+  "images": [],
+  "video": "",
+  "link": "",
+  "badge": {
+   "vi": "Giải Ưu tú (優秀獎) – Times Young Creative Awards 2026",
+   "en": "Merit Award – Times Young Creative Awards 2026",
+   "zh": "2026 時報金犢獎 優秀獎"
+  },
+  "card": "images/projects/yonho/card.jpg"
+ }
+]

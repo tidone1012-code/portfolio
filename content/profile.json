@@ -1,0 +1,656 @@
+{
+  "name": {
+    "vi": "Nguyễn Ngọc Nhân",
+    "en": "Nguyen Ngoc Nhan",
+    "zh": "阮玉仁"
+  },
+  "avatar": "images/uploads/avatar-2026e-sq.jpg",
+  "role": {
+    "vi": "Brand · Visual · 3D",
+    "en": "Brand · Visual · 3D",
+    "zh": "品牌 · 視覺 · 3D"
+  },
+  "available": true,
+  "status": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+  },
+  "bio": {
+    "vi": "Xin chào, tôi là Nguyễn Ngọc Nhân – Brand & Visual Designer, kết hợp thiết kế đồ hoạ với thiết kế 3D. Với tôi, thiết kế tốt bắt đầu từ việc hiểu đúng thương hiệu: nghiên cứu, xây dựng concept rồi mới triển khai hình ảnh – từ logo, bộ nhận diện thương hiệu, bao bì, poster đến key visual và video 3D sản phẩm. Tôi làm việc tỉ mỉ, kiểm soát từng chi tiết để mọi điểm chạm luôn nhất quán. Tôi sẵn sàng đồng hành trong các dự án branding, product visual và quảng cáo, infographic, minh hoạ; có thể giao tiếp bằng tiếng Việt và tiếng Trung. Nếu bạn cần biến ý tưởng thành hình ảnh rõ ràng và có cảm xúc, tôi rất vui có thể đồng hành cùng bạn.",
+    "en": "Hello, I'm Nguyen Ngoc Nhan – a Brand & Visual Designer combining graphic design with 3D design. To me, good design starts with truly understanding the brand: I research and build the concept before moving into visuals – from logos, brand identity, packaging and posters to key visuals and 3D product videos. Detail-driven, I keep every touchpoint consistent. I'm open to branding, product visual and advertising, infographic and illustration projects, and can communicate in Vietnamese and Mandarin. If you need to turn an idea into a clear, emotive visual, I'd be glad to work with you.",
+    "zh": "你好，我是阮玉仁，品牌與視覺設計師，結合平面設計與 3D 設計。對我來說，好的設計始於真正理解品牌：先研究、建立概念，再落實到視覺——從標誌、品牌識別、包裝、海報，到主視覺與 3D 產品影片。我注重細節，確保每個品牌接觸點都保持一致。可承接品牌建構、產品視覺與廣告、資訊圖表及插畫專案，並能以越南語與中文溝通。如果你想把想法化為清晰、有溫度的畫面，很樂意與你一起合作。"
+  },
+  "location": {
+    "vi": "Quận Trung Sơn, Đài Bắc",
+    "en": "Zhongshan, Taipei",
+    "zh": "臺北市 中山區"
+  },
+  "email": "tidone1012@gmail.com",
+  "phone": "",
+  "cv": "",
+  "socials": [
+    {
+      "platform": "behance",
+      "url": "https://www.behance.net/nhannguyen189"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/tidoday_ne/"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@tidodayne"
+    }
+  ],
+  "channels": [
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@tidodayne"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/tidoday_ne/"
+    }
+  ],
+  "tools": [
+    "ps",
+    "ai",
+    "id",
+    "blender",
+    "procreate",
+    "notion"
+  ],
+  "skills": [
+    {
+      "vi": "Thiết kế dàn trang / hình ảnh",
+      "en": "Layout & visual design",
+      "zh": "版面/視覺設計"
+    },
+    {
+      "vi": "Hoạch định nhận diện thương hiệu",
+      "en": "Brand identity planning",
+      "zh": "品牌視覺規劃"
+    },
+    {
+      "vi": "Kể chuyện",
+      "en": "Storytelling",
+      "zh": "敘事能力"
+    },
+    {
+      "vi": "Dựng & render sản phẩm 3D",
+      "en": "3D product modeling & rendering",
+      "zh": "3D 產品建模與渲染"
+    },
+    {
+      "vi": "Motion quảng cáo",
+      "en": "Advertising motion design",
+      "zh": "廣告動態設計"
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "vi": "Tiếng Việt",
+        "en": "Vietnamese",
+        "zh": "越南語"
+      },
+      "level": {
+        "vi": "Tiếng mẹ đẻ",
+        "en": "Native",
+        "zh": "母語"
+      },
+      "score": 6
+    },
+    {
+      "name": {
+        "vi": "Tiếng Trung",
+        "en": "Chinese",
+        "zh": "中文"
+      },
+      "level": {
+        "vi": "TOCFL B2 (流利級)",
+        "en": "TOCFL B2 (流利級)",
+        "zh": "TOCFL B2（流利級）"
+      },
+      "score": 4
+    }
+  ],
+  "education": [
+    {
+      "icon": "school",
+      "period": {
+        "vi": "2026 – nay",
+        "en": "2026 – present",
+        "zh": "2026 – 至今"
+      },
+      "school": {
+        "vi": "Khoá học 3D trực tuyến",
+        "en": "Online 3D Course",
+        "zh": "3D 線上課程"
+      },
+      "degree": {
+        "vi": "Dựng hình, chất liệu & motion sản phẩm 3D cho thương hiệu",
+        "en": "3D product modeling, texturing & motion for brands",
+        "zh": "品牌產品 3D 建模、材質與動態影像"
+      },
+      "note": {
+        "vi": "Nền tảng VFX · CGI",
+        "en": "VFX · CGI fundamentals",
+        "zh": "VFX・CGI 基礎"
+      },
+      "detail": {
+        "vi": "Học quy trình làm hình ảnh sản phẩm 3D cho thương hiệu: dựng mô hình (modeling), UV và chất liệu (texturing), ánh sáng – render, chuyển động camera và sản phẩm cho video quảng cáo; cùng kiến thức nền tảng về VFX và CGI.",
+        "en": "Learning the full 3D product-visual workflow for brands: modeling, UV and texturing, lighting and rendering, camera and product animation for commercial videos, plus VFX and CGI fundamentals.",
+        "zh": "學習品牌產品 3D 視覺的完整流程：建模、UV 與材質貼圖、燈光與算圖，以及廣告影片中的鏡頭與產品動態；並涵蓋 VFX 與 CGI 基礎。"
+      }
+    },
+    {
+      "period": {
+        "vi": "2024 – nay",
+        "en": "2024 – present",
+        "zh": "2024 – 至今"
+      },
+      "school": {
+        "vi": "Đại học Đại Đồng (Tatung University)",
+        "en": "Tatung University",
+        "zh": "大同大學"
+      },
+      "degree": {
+        "vi": "Thiết kế Truyền thông số – nhóm Thiết kế tương tác",
+        "en": "Digital Media Design – Interactive Design track",
+        "zh": "數位媒體設計學系 互動設計組"
+      },
+      "note": {
+        "vi": "Điểm trung bình 91.12/100",
+        "en": "Average 91.12/100",
+        "zh": "平均成績 91.12/100"
+      },
+      "detail": {
+        "vi": "Theo học Khoa Thiết kế Truyền thông số, nhóm Thiết kế tương tác. Nền tảng gồm thiết kế thị giác, nhận diện thương hiệu, thiết kế giao diện và trải nghiệm, dựng hình 3D và đồ hoạ chuyển động. Điểm trung bình 91.12/100; thực hiện dự án nghiên cứu sinh viên NSTC 2025 và đảm nhận vai trò phó lớp trưởng năm 3.",
+        "en": "Studying Digital Media Design on the Interactive Design track, covering visual design, brand identity, interface and experience design, 3D modeling and motion graphics. Average 91.12/100; carried out an NSTC undergraduate research project (2025) and serve as vice class representative in junior year.",
+        "zh": "就讀數位媒體設計學系互動設計組，學習視覺設計、品牌識別、介面與體驗設計、3D 建模與動態圖像。平均成績 91.12/100；執行 2025 國科會大專學生研究計畫，並擔任大三副班代。"
+      }
+    },
+    {
+      "period": "2022 – 2024",
+      "school": {
+        "vi": "Đại học Sư phạm Quốc lập Đài Loan (NTNU)",
+        "en": "National Taiwan Normal University (NTNU)",
+        "zh": "國立臺灣師範大學"
+      },
+      "degree": {
+        "vi": "Trung tâm Giảng dạy Hoa ngữ",
+        "en": "Mandarin Training Center",
+        "zh": "國語教學中心"
+      },
+      "note": {
+        "vi": "Xếp loại A/A",
+        "en": "Grade A/A",
+        "zh": "A級/A級"
+      },
+      "detail": {
+        "vi": "Hai năm học tiếng Hoa toàn thời gian tại Trung tâm Giảng dạy Hoa ngữ, xếp loại A/A, đạt TOCFL B2. Đây là nền tảng để tôi học chuyên ngành và làm việc hoàn toàn bằng tiếng Trung tại Đài Loan.",
+        "en": "Two years of full-time Mandarin study at the Mandarin Training Center, graded A/A, reaching TOCFL B2 – the foundation for studying and working fully in Chinese in Taiwan.",
+        "zh": "於國語教學中心全時研讀華語兩年，成績 A/A，取得 TOCFL B2，奠定在台灣以中文學習專業與工作的基礎。"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "icon": "work",
+      "position": {
+        "vi": "Thiết kế hình ảnh (Freelance)",
+        "en": "Visual Designer (Freelance)",
+        "zh": "視覺設計（Freelance）"
+      },
+      "company": {
+        "vi": "三時生活實驗室 · San Shi Living Lab",
+        "en": "三時生活實驗室 · San Shi Living Lab",
+        "zh": "三時生活實驗室 · San Shi Living Lab"
+      },
+      "period": {
+        "vi": "2026 – nay",
+        "en": "2026 – Present",
+        "zh": "2026 – 至今"
+      },
+      "bullets": [
+        {
+          "vi": "Thiết kế biển hiệu cửa hàng",
+          "en": "Storefront signage design",
+          "zh": "店面招牌設計"
+        },
+        {
+          "vi": "Thiết kế bảng thông tin và giá sản phẩm",
+          "en": "Product information and price tag design",
+          "zh": "商品資訊與價格標牌設計"
+        },
+        {
+          "vi": "Chụp ảnh sản phẩm, xử lý hình ảnh và viết bài đăng mạng xã hội",
+          "en": "Product photography, image production and social media copywriting",
+          "zh": "商品攝影、圖像製作與社群貼文撰寫"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "icon": "users",
+      "title": {
+        "vi": "Phó lớp trưởng (2026)",
+        "en": "Vice Class Representative (2026)",
+        "zh": "副班代（2026）"
+      },
+      "note": {
+        "vi": "Học kỳ 1 năm 3 – hỗ trợ thầy cô, tổ chức hoạt động và kết nối các bạn trong lớp.",
+        "en": "Junior year, fall semester – supporting faculty, organizing activities and connecting classmates.",
+        "zh": "大三上學期——協助師生溝通、籌辦活動並凝聚班級向心力。"
+      },
+      "period": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "icon": "flask",
+      "title": {
+        "vi": "Thực hiện dự án nghiên cứu sinh viên NSTC 2025",
+        "en": "NSTC Undergraduate Research Project 2025",
+        "zh": "執行 2025 國科會大專學生研究計畫"
+      },
+      "note": {
+        "vi": "Đề xuất và thực hiện dự án nghiên cứu, được NSTC phê duyệt tài trợ (xếp loại A/A).",
+        "en": "Proposed and carried out a research project, funded by NSTC (grade A/A).",
+        "zh": "申請並執行研究計畫，獲國科會核定補助（總評級 A/A）。"
+      },
+      "period": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "icon": "award",
+      "title": {
+        "vi": "Tham gia cuộc thi TISDC 2025",
+        "en": "Competed in TISDC 2025",
+        "zh": "參加 2025 台灣國際學生創意設計大賽（TISDC）"
+      },
+      "note": {
+        "vi": "Cuộc thi Thiết kế Sáng tạo Sinh viên Quốc tế Đài Loan.",
+        "en": "Taiwan International Student Design Competition.",
+        "zh": "台灣國際學生創意設計大賽。"
+      },
+      "period": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "icon": "feather",
+      "title": {
+        "vi": "Viết truyện kinh dị ngắn",
+        "en": "Writing horror short stories",
+        "zh": "創作恐怖短篇小說"
+      },
+      "note": {
+        "vi": "Nhiều kênh YouTube đã mua bản quyền truyện và chuyển thể thành audio.",
+        "en": "Several YouTube channels have licensed my stories and adapted them into audio.",
+        "zh": "曾獲多個 YouTube 頻道購買版權，並改編為有聲作品。"
+      },
+      "period": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "icon": "brush",
+      "title": {
+        "vi": "Thiết kế và bán sticker LINE",
+        "en": "Designing and selling LINE stickers",
+        "zh": "設計與販售 LINE 貼圖"
+      },
+      "note": {
+        "vi": "Tự lên ý tưởng, vẽ và phát hành bộ sticker trên LINE Store.",
+        "en": "Concepted, drew and published sticker sets on the LINE Store.",
+        "zh": "從構想、繪製到於 LINE 商店上架。"
+      },
+      "period": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "icon": "poster",
+      "title": {
+        "vi": "Thiết kế menu & chỉnh ảnh cho cửa hàng",
+        "en": "Menu design & photo retouching for local shops",
+        "zh": "店家菜單設計與修圖"
+      },
+      "note": {
+        "vi": "Nhận làm menu và chỉnh sửa hình ảnh sản phẩm cho các cửa hàng nhỏ.",
+        "en": "Freelance menus and product photo retouching for small businesses.",
+        "zh": "為小型店家設計菜單與修飾產品照片。"
+      },
+      "period": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "icon": "book",
+      "title": {
+        "vi": "Tham gia các cuộc thi thiết kế & văn học trong trường",
+        "en": "University design & literature competitions",
+        "zh": "參加校內設計與文學競賽"
+      },
+      "note": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "period": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      }
+    }
+  ],
+  "qr": "images/qr.png",
+  "qr_link": "https://q.me-qr.com/zvrl4aqy",
+  "toolsAux": [
+    "ae",
+    "pr",
+    "davinci",
+    "figma"
+  ],
+  "projectExp": [
+    {
+      "project": "coresc",
+      "type": {
+        "vi": "Dự án cá nhân",
+        "en": "Personal project",
+        "zh": "個人專案"
+      },
+      "field": {
+        "vi": "Thiết kế thương hiệu",
+        "en": "Brand Identity",
+        "zh": "品牌識別"
+      },
+      "period": "2026",
+      "title": {
+        "vi": "CORESC – Thương hiệu hương thơm",
+        "en": "CORESC – Fragrance brand",
+        "zh": "CORESC – 香氛品牌"
+      },
+      "desc": {
+        "vi": "Xây dựng trọn vẹn thương hiệu cho dòng sản phẩm hương thơm gồm nước hoa, nến thơm và tinh dầu thơm phòng. Phụ trách toàn bộ quy trình: phát triển concept, thiết kế logo cùng hệ biến thể cho 4 dòng hương, key visual, bộ nhận diện, poster sản phẩm, video quảng cáo và video 3D chuyển động sản phẩm.",
+        "en": "End-to-end branding for a fragrance line covering perfume, scented candles and room diffusers. I led the whole process: concept development, a logo system with variations for four scent families, key visuals, the identity system, product posters, a promotional video and a 3D product motion film.",
+        "zh": "為香氛系列（香水、香氛蠟燭與室內擴香）打造完整品牌。負責整體流程：概念發想、標誌設計及四大香調的標誌延伸、主視覺、品牌識別系統、產品海報、廣告影片與 3D 產品動態影片。"
+      },
+      "tags": [
+        "Brand concept",
+        "Logo variations",
+        "Key visual",
+        "Identity system",
+        "Poster",
+        "3D product motion"
+      ]
+    },
+    {
+      "project": "cytera",
+      "type": {
+        "vi": "Dự án cá nhân",
+        "en": "Personal project",
+        "zh": "個人專案"
+      },
+      "field": {
+        "vi": "Thiết kế thương hiệu · 3D",
+        "en": "Brand Identity · 3D",
+        "zh": "品牌識別 · 3D"
+      },
+      "period": "2026",
+      "title": {
+        "vi": "Cytéra – Thương hiệu serum dưỡng da",
+        "en": "Cytéra – Skincare serum brand",
+        "zh": "Cytéra – 保養精華液品牌"
+      },
+      "desc": {
+        "vi": "Thiết kế thương hiệu cho dòng serum phục hồi da Copper Peptide. Bắt đầu từ nghiên cứu định hướng và định vị thương hiệu, phác thảo ý tưởng, đến thiết kế logo, xây dựng phong cách hình ảnh, bộ nhận diện, bao bì, poster sản phẩm và chuỗi key visual 3D, cùng video quảng cáo sản phẩm 3D chuyển động.",
+        "en": "Brand design for a Copper Peptide skin-repair serum. From brand research and positioning to concept sketches, logo design, visual language, identity system, packaging, product posters, a series of 3D key visuals and an animated 3D product commercial.",
+        "zh": "為胜肽修護精華液打造品牌。從品牌研究與定位、概念草圖，到標誌設計、視覺風格、識別系統、包裝、產品海報與一系列 3D 主視覺，以及 3D 動態產品廣告。"
+      },
+      "tags": [
+        "Brand research",
+        "Logo",
+        "Packaging",
+        "3D key visual",
+        "Product motion"
+      ]
+    },
+    {
+      "project": "kimduyen",
+      "type": {
+        "vi": "Dự án cá nhân",
+        "en": "Personal project",
+        "zh": "個人專案"
+      },
+      "field": {
+        "vi": "Dựng hình 3D",
+        "en": "3D Modeling",
+        "zh": "3D 建模"
+      },
+      "period": "2026",
+      "title": {
+        "vi": "Sài Gòn Hồi Ức – Tiệm may áo dài 3D",
+        "en": "Saigon Memories – 3D áo dài tailor shop",
+        "zh": "西貢回憶 – 3D 奧黛裁縫店"
+      },
+      "desc": {
+        "vi": "Tái hiện bằng 3D chiếc máy may đạp chân trong một tiệm may áo dài Sài Gòn thập niên 1960–1970. Dự án bắt đầu từ nghiên cứu văn hoá và lịch sử giai đoạn này: chất liệu, chất vải, hoa văn, hoạ tiết và kiểu chữ đặc trưng. Từ dữ liệu đã phân tích, dựng hình và xử lý chất liệu trên Blender để vật thể đạt độ chân thực cao nhất so với nguyên mẫu.",
+        "en": "A 3D recreation of a treadle sewing machine inside a 1960s–70s Saigon áo dài tailor shop. The project began with research into the culture and history of the period – materials, fabrics, textile patterns, ornaments and typography of the time. Based on that analysis, I modelled and textured everything in Blender to stay as true to the real objects as possible.",
+        "zh": "以 3D 重現 1960–70 年代西貢奧黛裁縫店中的腳踏縫紉機。專案從研究該時期的越南文化與歷史開始：材質、布料、紋樣、圖案與當時的字體。根據分析結果，在 Blender 中建模並處理材質，力求貼近實物。"
+      },
+      "tags": [
+        "Cultural research",
+        "Material study",
+        "Blender modeling",
+        "Texturing",
+        "Lighting & render"
+      ]
+    },
+    {
+      "project": "tidoapp",
+      "type": {
+        "vi": "Dự án học tập",
+        "en": "Academic project",
+        "zh": "課程專案"
+      },
+      "field": {
+        "vi": "Thiết kế UI/UX",
+        "en": "UI/UX Design",
+        "zh": "UI/UX 設計"
+      },
+      "period": "2025",
+      "title": {
+        "vi": "TIDO – Ứng dụng mua bán đồ second-hand",
+        "en": "TIDO – Second-hand fashion app",
+        "zh": "TIDO – 二手服飾買賣 App"
+      },
+      "desc": {
+        "vi": "Thiết kế UI/UX cho ứng dụng mua bán quần áo second-hand, hướng đến kéo dài vòng đời trang phục. Ứng dụng giải quyết bốn vấn đề: khó tìm sản phẩm đúng phong cách, thông tin không minh bạch, giao dịch thiếu an toàn và thiếu cộng đồng đáng tin cậy. Thực hiện toàn bộ quy trình từ nghiên cứu người dùng (Persona, User Journey, User Flow) đến logo, mascot, hệ thống icon, giao diện và prototype trên Figma, cùng bộ sticker LINE.",
+        "en": "UI/UX design for a second-hand clothing marketplace that extends the life of garments. The app tackles four problems: finding items that match your style, unclear product information, unsafe transactions and the lack of a trustworthy community. I covered the full process – user research (persona, user journey, user flow), logo, mascot, icon system, interface and Figma prototype, plus a LINE sticker set.",
+        "zh": "TIDO 是一款以延長服裝生命週期為核心的二手服飾買賣 App，服務想整理衣櫃的賣家，以及希望以合理價格購買耐穿品牌服飾的買家。App 解決四個問題：難以找到符合個人風格的商品、商品資訊不透明、交易安全不足，以及缺乏值得信賴的二手社群。我負責從使用者研究（Persona、User Journey、User Flow）到 Logo、吉祥物、圖示、Figma 介面與 LINE 貼圖的完整設計。"
+      },
+      "tags": [
+        "User research",
+        "User flow",
+        "UI design",
+        "Figma prototype",
+        "Mascot",
+        "LINE stickers"
+      ]
+    },
+    {
+      "project": "tisdo",
+      "type": {
+        "vi": "Dự án cá nhân",
+        "en": "Personal project",
+        "zh": "個人專案"
+      },
+      "field": {
+        "vi": "Thiết kế thương hiệu",
+        "en": "Brand Identity",
+        "zh": "品牌識別"
+      },
+      "period": "2023",
+      "title": {
+        "vi": "TISD·O – Thương hiệu thời trang",
+        "en": "TISD·O – Fashion brand",
+        "zh": "TISD·O – 時尚品牌"
+      },
+      "desc": {
+        "vi": "Xây dựng hệ thống nhận diện cho một thương hiệu thời trang hiện đại: nghiên cứu định hướng, phác thảo ý tưởng, thiết kế logo, key visual và phong cách thương hiệu; triển khai bộ nhận diện, nhãn mác, bao bì, poster, bài đăng mạng xã hội và nhiều dạng sản phẩm ứng dụng.",
+        "en": "An identity system for a contemporary fashion brand: brand direction research, concept sketches, logo, key visual and brand style, rolled out across stationery, labels, packaging, posters, social media posts and a range of applied products.",
+        "zh": "為現代時尚品牌建立識別系統：品牌方向研究、概念草圖、標誌、主視覺與品牌風格，並延伸至識別應用、吊牌標籤、包裝、海報、社群貼文與多樣化的產品應用。"
+      },
+      "tags": [
+        "Brand direction",
+        "Logo",
+        "Key visual",
+        "Packaging",
+        "Social media",
+        "Apparel"
+      ]
+    },
+    {
+      "project": "aicap",
+      "type": {
+        "vi": "Dự án học tập",
+        "en": "Academic project",
+        "zh": "課程專案"
+      },
+      "field": {
+        "vi": "Thiết kế infographic",
+        "en": "Infographic Design",
+        "zh": "資訊圖表設計"
+      },
+      "period": "2025",
+      "title": {
+        "vi": "Ancient Egypt – Kim tự tháp & Xác ướp",
+        "en": "Ancient Egypt – Pyramids & Mummies",
+        "zh": "古埃及 – 金字塔與木乃伊"
+      },
+      "desc": {
+        "vi": "Nghiên cứu chuyên sâu hai chủ đề: cấu trúc quần thể Kim tự tháp Giza và quy trình ướp xác của người Ai Cập cổ đại. Chọn lọc và đối chiếu thông tin, xây dựng bố cục, vẽ minh hoạ và phối màu để chuyển hoá dữ liệu phức tạp thành hai poster infographic và một sổ tay 22 trang.",
+        "en": "In-depth research on two topics: the structure of the Giza pyramid complex and ancient Egyptian mummification. I selected and cross-checked information, built the layouts, drew the illustrations and set the colour palette to turn complex data into two infographic posters and a 22-page booklet.",
+        "zh": "深入研究兩大主題：吉薩金字塔群的結構與古埃及木乃伊的製作方式。篩選並查證資料，規劃版面、繪製插畫與配色，將複雜資訊轉化為兩張資訊圖表海報與一本 22 頁手冊。"
+      },
+      "tags": [
+        "Research",
+        "Information hierarchy",
+        "Layout",
+        "Vector illustration",
+        "Editorial"
+      ]
+    },
+    {
+      "project": "nhatbinh",
+      "type": {
+        "vi": "Dự án học tập",
+        "en": "Academic project",
+        "zh": "課程專案"
+      },
+      "field": {
+        "vi": "Thiết kế infographic",
+        "en": "Infographic Design",
+        "zh": "資訊圖表設計"
+      },
+      "period": "2025",
+      "title": {
+        "vi": "Áo Nhật Bình – Lễ phục triều Nguyễn",
+        "en": "Áo Nhật Bình – Nguyễn-dynasty court robe",
+        "zh": "日平衣 – 阮朝宮廷禮服"
+      },
+      "desc": {
+        "vi": "Nghiên cứu về áo Nhật Bình – lễ phục cung đình triều Nguyễn – trên các khía cạnh lịch sử, văn hoá và cấu trúc trang phục. Từ tư liệu đã tổng hợp, xây dựng bố cục, vẽ minh hoạ và phối màu để truyền tải thông tin một cách trực quan dưới dạng poster infographic.",
+        "en": "Research on the Áo Nhật Bình – the Nguyễn-dynasty court robe – covering its history, cultural meaning and garment structure. From the collected sources, I built the layout, drew the illustrations and chose the colours to present the information visually as an infographic poster.",
+        "zh": "研究阮朝宮廷禮服「日平衣」的歷史、文化與服裝結構。根據彙整的資料規劃版面、繪製插畫並配色，以資訊圖表海報直觀呈現內容。"
+      },
+      "tags": [
+        "Historical research",
+        "Costume study",
+        "Illustration",
+        "Infographic"
+      ]
+    },
+    {
+      "project": "longshan",
+      "type": {
+        "vi": "Dự án nhóm",
+        "en": "Team project",
+        "zh": "團隊專案"
+      },
+      "field": {
+        "vi": "UX/UI · 3D · Nghiên cứu",
+        "en": "UX/UI · 3D · Research",
+        "zh": "UX/UI · 3D · 研究"
+      },
+      "period": "2026",
+      "title": {
+        "vi": "Chùa Long Sơn – Website hướng dẫn lễ bái",
+        "en": "Lungshan Temple – Visit Guide Website",
+        "zh": "龍山寺 – 參拜導覽網站"
+      },
+      "desc": {
+        "vi": "Website chạy trên điện thoại giúp khách nước ngoài lần đầu đến chùa Long Sơn tự hoàn thành một lượt lễ bái: bản đồ 3D dẫn đường 7 trạm, thẻ thần linh, xin keo và giải xăm bằng 6 ngôn ngữ, gợi ý bùa bình an và thẻ kỷ niệm. Nhóm thực hiện khảo sát thực địa, UX/UI, dựng 3D ngôi chùa, linh vật Tiểu Long và front-end.",
+        "en": "A mobile website that helps first-time foreign visitors complete a worship visit at Lungshan Temple on their own: a 3D map guiding 7 stops, deity cards, online divination blocks and fortune readings in 6 languages, amulet suggestions and a souvenir card. The team handled field research, UX/UI, the 3D temple model, the 'Little Dragon' mascot and front-end.",
+        "zh": "讓第一次來的外國旅客在手機上自行完成一次龍山寺參拜：3D 地圖帶路 7 站、神明卡、線上擲筊與 6 語解籤、平安符推薦與紀念卡。團隊負責田野研究、UX/UI、3D 龍山寺建模、吉祥物「小龍」與前端製作。"
+      },
+      "tags": [
+        "Field research",
+        "UX/UI",
+        "3D model",
+        "Mascot (IP)",
+        "Front-end",
+        "6 languages"
+      ]
+    }
+  ],
+  "bioShort": {
+    "vi": "Nhà thiết kế thương hiệu & hình ảnh, kết hợp đồ hoạ với dựng hình và render 3D sản phẩm. Tỉ mỉ trong từng chi tiết, luôn bắt đầu từ việc hiểu đúng thương hiệu.",
+    "en": "Brand & visual designer combining graphic design with 3D product modeling and rendering. Detail-minded, always starting from a clear understanding of the brand.",
+    "zh": "品牌與視覺設計師，結合平面設計與 3D 產品建模渲染。重視細節，總是從理解品牌出發。"
+  },
+  "portrait": "images/uploads/avatar-2026e.jpg",
+  "languagesHidden": [
+    {
+      "name": {
+        "vi": "Tiếng Anh",
+        "en": "English",
+        "zh": "英語"
+      },
+      "level": {
+        "vi": "Giao tiếp cơ bản",
+        "en": "Basic communication",
+        "zh": "基礎溝通"
+      },
+      "score": 2
+    }
+  ],
+  "statusHidden": {
+    "vi": "Đang tìm những cơ hội thực tập và hợp tác thiết kế",
+    "en": "Open to internships & design collaborations",
+    "zh": "尋找實習與設計合作機會"
+  },
+  "cardName": {
+    "vi": "Ngọc Nhân",
+    "en": "Ngoc Nhan",
+    "zh": "阮玉仁"
+  }
+}

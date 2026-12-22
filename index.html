@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css?v=116">
+  <script>/* Chế độ sáng/tối: mặc định tối, nhớ lựa chọn của người xem */
+    (function(){var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");})();</script>
+</head>
+<body>
+  <div class="shell">
+    <!-- CỘT TRÁI: thẻ hồ sơ (trên điện thoại sẽ nằm trên cùng) -->
+    <aside class="side">
+      <div class="side__inner" id="sideInner">
+        <div class="side__brand" id="sideBrand">
+          <a class="logo logo--tile" id="logo" href="#work" aria-label="REN – Home"><span class="logo__tile"><span class="logo__anim"><canvas width="240" height="240" aria-hidden="true"></canvas><video id="logoAnim" src="images/logo-head.mp4" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video></span></span></a>
+          <button class="iconbtn layout-btn" id="layoutBtn" data-i18n-aria="layout"><span class="ico" data-icon="layout"></span></button>
+        </div>
+        <!-- Thẻ hồ sơ: ảnh + tên + trạng thái + liên hệ + số liệu gộp thành một khối -->
+        <section class="pcard" id="pcard">
+          <div class="pcard__cover">
+            <button class="avatar" id="avatarBtn" data-open-story aria-label="Intro">
+              <img id="avatar" alt="">
+              <span class="avatar__dot" id="avatarDot" hidden></span>
+            </button>
+            <p class="status" id="status" hidden></p>
+            <div class="side__top">
+              <div class="side__who">
+                <h1 class="name" id="name"></h1>
+                <p class="role" id="role"></p>
+                <button class="intro" data-open-story><span class="ico" data-icon="playc"></span><span data-i18n="intro30"></span></button>
+              </div>
+            </div>
+          </div>
+          <div class="side__id"><p class="bio side-bio" id="sideBio"></p></div>
+          <section class="reach" id="reach"></section>
+          <dl class="facts" id="facts"></dl>
+        </section>
+
+        <div class="side__aside">
+          <section class="langbox" id="langbox"></section>
+          <section class="kit" id="kit"></section>
+        </div>
+
+        <p class="side__foot" id="footer"></p>
+      </div>
+    </aside>
+
+    <!-- CỘT PHẢI: nội dung -->
+    <main class="main">
+      <header class="nav" id="nav">
+        <div class="nav__brand" id="navBrand"></div>
+        <nav class="nav__tabs">
+          <a href="#about" data-tab="about"><span data-i18n="tabAbout"></span></a>
+          <a href="#work" data-tab="work"><span data-i18n="tabWork"></span><sup id="countWork"></sup></a>
+          <a href="#awards" data-tab="awards"><span data-i18n="tabAwards"></span><sup id="countAwards"></sup></a>
+          <a href="#stories" data-tab="stories"><span data-i18n="tabStories"></span></a>
+        </nav>
+        <div class="nav__right">
+          <div class="lang" id="lang">
+            <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language"></button>
+            <div class="lang__menu" id="langMenu" role="menu" hidden>
+              <button role="menuitemradio" data-lang="vi">Tiếng Việt</button>
+              <button role="menuitemradio" data-lang="en">English</button>
+              <button role="menuitemradio" data-lang="zh">繁體中文</button>
+            </div>
+          </div>
+          <button class="iconbtn" id="themeBtn" data-i18n-aria="theme"></button>
+          <button class="iconbtn" id="shareBtn" data-i18n-aria="share"><span class="ico" data-icon="share"></span></button>
+        </div>
+      </header>
+
+      <section class="panel" id="panel-about" hidden>
+        <div class="about-hero" id="aboutHero"></div>
+        <div id="aboutBody"></div>
+      </section>
+      <section class="panel" id="panel-work">
+        <h2 class="msec" data-i18n="tabWork"></h2>
+        <div class="filters" id="filters"></div>
+        <div class="subfilters" id="subfilters"></div>
+        <div class="works" id="works"></div>
+        <div id="moreWork"></div>
+      </section>
+      <section class="panel" id="panel-awards" hidden><h2 class="msec" data-i18n="tabAwards"></h2><div id="awardsBody"></div></section>
+      <section class="panel" id="panel-stories" hidden><h2 class="msec" data-i18n="tabStories"></h2><div id="storiesBody"></div></section>
+    </main>
+  </div>
+
+  <!-- Trang chi tiết tác phẩm -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet__bar">
+      <button class="sheet__back" id="sheetClose"><span class="ico" data-icon="left"></span><span data-i18n="back"></span></button>
+      <span class="sheet__count" id="sheetCount"></span>
+      <button class="btn btn--square" id="sheetShare" data-i18n-aria="share"><span class="ico" data-icon="share"></span></button>
+    </div>
+    <article class="case" id="case"></article>
+  </div>
+
+  <!-- Giới thiệu nhanh 30 giây -->
+  <div class="story" id="story" role="dialog" aria-modal="true" hidden>
+    <button class="story__arrow story__arrow--prev" data-story="-1" data-i18n-aria="prev"><span class="ico" data-icon="left"></span></button>
+    <div class="story__card" id="storyCard"></div>
+    <button class="story__arrow story__arrow--next" data-story="1" data-i18n-aria="next"><span class="ico" data-icon="right"></span></button>
+  </div>
+
+  <!-- Xem ảnh lớn -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" data-lb="close" data-i18n-aria="close"><span class="ico" data-icon="close"></span></button>
+    <button class="lightbox__nav lightbox__nav--prev" data-lb="-1" data-i18n-aria="prev"><span class="ico" data-icon="left"></span></button>
+    <figure class="lightbox__fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" data-lb="1" data-i18n-aria="next"><span class="ico" data-icon="right"></span></button>
+  </div>
+
+  <!-- QR lớn -->
+  <div class="qrmodal" id="qrmodal" hidden>
+    <div class="qrmodal__card">
+      <button class="qrmodal__close" data-qr="close" data-i18n-aria="close"><span class="ico" data-icon="close"></span></button>
+      <img id="qrBig" alt="QR">
+      <p class="qrmodal__t" data-i18n="qrTitle"></p>
+      <p class="qrmodal__s" data-i18n="qrHint"></p>
+      <a class="btn btn--solid" id="qrOpen" target="_blank" rel="noopener"><span data-i18n="openLink"></span></a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="assets/app.js?v=116"></script>
+</body>
+</html>

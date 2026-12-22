@@ -1,0 +1,195 @@
+[
+ {
+  "year": "2026",
+  "title": {
+   "vi": "Giải Nhất – Cuộc thi thuyết trình cuối kỳ Đại sư giảng tọa (I), năm học 115",
+   "en": "First Place – Master Lecture Series (I) Final Presentation Competition, Academic Year 115",
+   "zh": "第一名｜115 學年度大師講座（一）期末發表競賽"
+  },
+  "organizer": {
+   "vi": "Đại học Đại Đồng (Tatung University) · Khoa Thiết kế Truyền thông Số",
+   "en": "Tatung University · Department of Digital Media Design",
+   "zh": "大同大學 · 數位媒體設計學系"
+  },
+  "project": "",
+  "link": "",
+  "featured": true
+ },
+ {
+  "year": "2026",
+  "title": {
+   "vi": "Học bổng Giáo dục Tizao lần thứ 22",
+   "en": "22nd Tizao Educational Scholarship",
+   "zh": "第22屆 焜灶教育獎學金"
+  },
+  "organizer": {
+   "vi": "Quỹ Lin Dong Shan Tang, Đài Bắc",
+   "en": "Lin Dong Shan Tang Foundation, Taipei",
+   "zh": "財團法人台北市林東山堂"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "2026",
+  "title": {
+   "vi": "Giải Khuyến khích (優秀獎) – Times Young Creative Awards 2026",
+   "en": "Merit Award – 2026 Times Young Creative Awards",
+   "zh": "優秀獎｜2026 時報金犢獎國際競賽"
+  },
+  "organizer": {
+   "vi": "時報金犢獎",
+   "en": "Times Young Creative Awards",
+   "zh": "時報金犢獎"
+  },
+  "project": "yonho",
+  "link": "",
+  "featured": true
+ },
+ {
+  "year": "2025",
+  "title": {
+   "vi": "Dự án nghiên cứu sinh viên NSTC được phê duyệt tài trợ (xếp loại A/A)",
+   "en": "NSTC Undergraduate Research Project – funded (overall grade A/A)",
+   "zh": "國科會大專學生研究計畫 獲核定補助（總評級 A/A）"
+  },
+  "organizer": {
+   "vi": "Hội đồng Khoa học & Công nghệ Quốc gia Đài Loan (NSTC)",
+   "en": "National Science and Technology Council (NSTC)",
+   "zh": "國家科學及技術委員會"
+  },
+  "project": "",
+  "link": "",
+  "featured": true,
+  "pin": true
+ },
+ {
+  "year": "2025",
+  "title": {
+   "vi": "Giải Nhất – Cuộc thi Đọc sách kinh điển (Xuân 2025)",
+   "en": "1st Place – Classics Reading Competition (Spring 2025)",
+   "zh": "第一名｜大同大學經典閱讀競賽（2025 春季）"
+  },
+  "organizer": {
+   "vi": "Đại học Đại Đồng",
+   "en": "Tatung University",
+   "zh": "大同大學"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "2024",
+  "title": {
+   "vi": "Giải Nhì – Cuộc thi Đọc sách kinh điển (Thu 2024)",
+   "en": "2nd Place – Classics Reading Competition (Fall 2024)",
+   "zh": "第二名｜大同大學經典閱讀競賽（2024 秋季）"
+  },
+  "organizer": {
+   "vi": "Đại học Đại Đồng",
+   "en": "Tatung University",
+   "zh": "大同大學"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "",
+  "title": {
+   "vi": "Giải Nhất – Triển lãm cuối kỳ I, hạng mục Thiết kế thông tin thị giác",
+   "en": "1st Place – First-semester Final Exhibition, Visual Information Design",
+   "zh": "第一名｜數位媒體設計系第一學期期末展 視覺資訊設計"
+  },
+  "organizer": {
+   "vi": "Khoa Thiết kế Truyền thông số – Đại học Đại Đồng",
+   "en": "Dept. of Digital Media Design, Tatung University",
+   "zh": "大同大學數位媒體設計學系"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "2025",
+  "title": {
+   "vi": "Giải Nhì – Cuộc thi Thiết kế Logo của Khoa",
+   "en": "2nd Place – Department Logo Design Competition",
+   "zh": "第二名｜數位媒體設計系 LOGO 設計競賽"
+  },
+  "organizer": {
+   "vi": "Khoa Thiết kế Truyền thông số – Đại học Đại Đồng",
+   "en": "Dept. of Digital Media Design, Tatung University",
+   "zh": "大同大學數位媒體設計學系"
+  },
+  "project": "dmd",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "2025",
+  "title": {
+   "vi": "Học bổng Giáo dục Tizao lần thứ 21",
+   "en": "21st Tizao Educational Scholarship",
+   "zh": "第21屆 焜灶教育獎學金"
+  },
+  "organizer": {
+   "vi": "Quỹ Lin Dong Shan Tang, Đài Bắc",
+   "en": "Lin Dong Shan Tang Foundation, Taipei",
+   "zh": "財團法人台北市林東山堂"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "",
+  "title": {
+   "vi": "Giải Học sinh Giỏi Toàn diện – đứng nhất lớp",
+   "en": "Academic Excellence Award – 1st in class",
+   "zh": "全班學業成績第一名品學兼優獎"
+  },
+  "organizer": {
+   "vi": "Đại học Đại Đồng",
+   "en": "Tatung University",
+   "zh": "大同大學"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "",
+  "title": {
+   "vi": "Giải Nhì – Tác phẩm cuối kỳ môn Thiết kế bố cục",
+   "en": "2nd Place – Layout Design Final Project",
+   "zh": "第二名｜數位媒體設計系 版面設計 期末作品"
+  },
+  "organizer": {
+   "vi": "Khoa Thiết kế Truyền thông số – Đại học Đại Đồng",
+   "en": "Dept. of Digital Media Design, Tatung University",
+   "zh": "大同大學數位媒體設計學系"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ },
+ {
+  "year": "",
+  "title": {
+   "vi": "Chứng nhận hoàn thành khoá Đạo đức học thuật (NSTC)",
+   "en": "Research Ethics Education Course Certificate (NSTC)",
+   "zh": "學術倫理教育課程修課證明（NSTC）認證"
+  },
+  "organizer": {
+   "vi": "NSTC",
+   "en": "NSTC",
+   "zh": "國家科學及技術委員會"
+  },
+  "project": "",
+  "link": "",
+  "featured": false
+ }
+]
