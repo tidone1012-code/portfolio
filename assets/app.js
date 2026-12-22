@@ -226,7 +226,7 @@
   }
   function renderProfile() {
     const p = state.profile;
-    document.title = `${name()} · ${t(p.role) || "Portfolio"}`;
+    document.title = ({ zh: "玉仁PORTFOLIO", vi: "NGỌC NHÂN PORTFOLIO", en: "NGOC NHAN PORTFOLIO" })[state.lang] || "NGỌC NHÂN PORTFOLIO";
     $("#avatar").src = p.portrait || p.avatar || "";
     $("#avatar").alt = name();
     $("#avatarDot").hidden = !p.available;
